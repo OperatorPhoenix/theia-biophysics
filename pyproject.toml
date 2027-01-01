@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools==80.9.0", "wheel==0.48.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "theia-biophysics"
+version = "0.1.4"
+description = "THEIA Biophysics -- Reconciled Pre-Genetic Heredity, Mass-Action CRN Compilation, Trophic Ecology, Simplicial Contagion & Overdamped Homeostasis."
+readme = "README.md"
+license = "LicenseRef-MITNC-1.1"
+license-files = ["LICENSE"]
+requires-python = ">=3.10"
+dependencies = [
+  "numpy>=1.24",
+  "arche-dynamics>=0.1.6,<0.2",
+  "theia-dynamics>=0.1.6,<0.2",
+]
+
+[project.scripts]
+theia-biophysics = "theia_biophysics.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/OperatorPhoenix/theia-biophysics"
+Repository = "https://github.com/OperatorPhoenix/theia-biophysics"
+Issues = "https://github.com/OperatorPhoenix/theia-biophysics/issues"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+"*" = ["*.c", "*.h", "*.json", "*.html", "*.css", "*.js", "*.ico", "*.csv", "*.jsonl", "*.md", "*.txt"]

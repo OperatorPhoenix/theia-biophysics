@@ -1,0 +1,2190 @@
+{
+  "authored_count": 47,
+  "authored_declaration_count": 47,
+  "authored_theorem_count": 39,
+  "b3_metadata_dimensions": [
+    "authorship",
+    "compiler_or_tactic_generation",
+    "scientific_role",
+    "mathematical_extent",
+    "quantitative_non_vacuity",
+    "package_ownership",
+    "stable_identity",
+    "source_provenance"
+  ],
+  "compiler_auxiliary_count": 2,
+  "count": 49,
+  "declaration_count": 49,
+  "deduplicated_aux_accounting": [],
+  "deduplicated_repeat_count": 0,
+  "entries": [
+    {
+      "authorship": "primary_source_declaration",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "compiler_or_tactic_generation": "source_declaration",
+      "file": "TheiaBiophysics/Contagion.lean",
+      "is_compiler_auxiliary": false,
+      "kind": "theorem",
+      "mathematical_extent": "law",
+      "module": "TheiaBiophysics.Contagion",
+      "name": "TheiaBiophysics.Contagion.contagion_critical_quarantine_shunt_eradication",
+      "package_ownership": {
+        "native_root_prefix": true,
+        "owning_module": "TheiaBiophysics.Contagion",
+        "owning_package": "theia-biophysics",
+        "owning_root_namespace": "TheiaBiophysics"
+      },
+      "public_file": "TheiaBiophysics/Contagion.lean",
+      "public_fqn": "TheiaBiophysics.Contagion.contagion_critical_quarantine_shunt_eradication",
+      "public_line": 62,
+      "public_module": "TheiaBiophysics.Contagion",
+      "quantitative_non_vacuity": "pure_no_data",
+      "scientific_role": "public_flagship",
+      "source_provenance": {
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "canonical_source_revision": "0000000000000000000000000000000000000000",
+        "package": "theia-biophysics",
+        "public_file": "TheiaBiophysics/Contagion.lean",
+        "public_line": 62,
+        "type_ast_sha256": null,
+        "version": "0.1.4"
+      },
+      "stable_id": "urn:theia-biophysics:thm:TheiaBiophysics.Contagion.contagion_critical_quarantine_shunt_eradication",
+      "stable_identity": "urn:theia-biophysics:thm:TheiaBiophysics.Contagion.contagion_critical_quarantine_shunt_eradication",
+      "start_line": 62,
+      "type_ast_sha256": null,
+      "value_ast_sha256": null
+    },
+    {
+      "authorship": "primary_source_declaration",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "compiler_or_tactic_generation": "source_declaration",
+      "file": "TheiaBiophysics/Contagion.lean",
+      "is_compiler_auxiliary": false,
+      "kind": "theorem",
+      "mathematical_extent": "law",
+      "module": "TheiaBiophysics.Contagion",
+      "name": "TheiaBiophysics.Contagion.contagion_order1_transcritical_threshold",
+      "package_ownership": {
+        "native_root_prefix": true,
+        "owning_module": "TheiaBiophysics.Contagion",
+        "owning_package": "theia-biophysics",
+        "owning_root_namespace": "TheiaBiophysics"
+      },
+      "public_file": "TheiaBiophysics/Contagion.lean",
+      "public_fqn": "TheiaBiophysics.Contagion.contagion_order1_transcritical_threshold",
+      "public_line": 22,
+      "public_module": "TheiaBiophysics.Contagion",
+      "quantitative_non_vacuity": "pure_no_data",
+      "scientific_role": "public_flagship",
+      "source_provenance": {
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "canonical_source_revision": "0000000000000000000000000000000000000000",
+        "package": "theia-biophysics",
+        "public_file": "TheiaBiophysics/Contagion.lean",
+        "public_line": 22,
+        "type_ast_sha256": null,
+        "version": "0.1.4"
+      },
+      "stable_id": "urn:theia-biophysics:thm:TheiaBiophysics.Contagion.contagion_order1_transcritical_threshold",
+      "stable_identity": "urn:theia-biophysics:thm:TheiaBiophysics.Contagion.contagion_order1_transcritical_threshold",
+      "start_line": 22,
+      "type_ast_sha256": null,
+      "value_ast_sha256": null
+    },
+    {
+      "authorship": "primary_source_declaration",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "compiler_or_tactic_generation": "source_declaration",
+      "file": "TheiaBiophysics/Contagion.lean",
+      "is_compiler_auxiliary": false,
+      "kind": "theorem",
+      "mathematical_extent": "law",
+      "module": "TheiaBiophysics.Contagion",
+      "name": "TheiaBiophysics.Contagion.contagion_quarantine_all_time_suppression",
+      "package_ownership": {
+        "native_root_prefix": true,
+        "owning_module": "TheiaBiophysics.Contagion",
+        "owning_package": "theia-biophysics",
+        "owning_root_namespace": "TheiaBiophysics"
+      },
+      "public_file": "TheiaBiophysics/Contagion.lean",
+      "public_fqn": "TheiaBiophysics.Contagion.contagion_quarantine_all_time_suppression",
+      "public_line": 74,
+      "public_module": "TheiaBiophysics.Contagion",
+      "quantitative_non_vacuity": "pure_no_data",
+      "scientific_role": "public_flagship",
+      "source_provenance": {
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "canonical_source_revision": "0000000000000000000000000000000000000000",
+        "package": "theia-biophysics",
+        "public_file": "TheiaBiophysics/Contagion.lean",
+        "public_line": 74,
+        "type_ast_sha256": null,
+        "version": "0.1.4"
+      },
+      "stable_id": "urn:theia-biophysics:thm:TheiaBiophysics.Contagion.contagion_quarantine_all_time_suppression",
+      "stable_identity": "urn:theia-biophysics:thm:TheiaBiophysics.Contagion.contagion_quarantine_all_time_suppression",
+      "start_line": 74,
+      "type_ast_sha256": null,
+      "value_ast_sha256": null
+    },
+    {
+      "authorship": "primary_source_declaration",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "compiler_or_tactic_generation": "source_declaration",
+      "file": "TheiaBiophysics/Contagion.lean",
+      "is_compiler_auxiliary": false,
+      "kind": "theorem",
+      "mathematical_extent": "law",
+      "module": "TheiaBiophysics.Contagion",
+      "name": "TheiaBiophysics.Contagion.contagion_simplicial_order2_critical_mass",
+      "package_ownership": {
+        "native_root_prefix": true,
+        "owning_module": "TheiaBiophysics.Contagion",
+        "owning_package": "theia-biophysics",
+        "owning_root_namespace": "TheiaBiophysics"
+      },
+      "public_file": "TheiaBiophysics/Contagion.lean",
+      "public_fqn": "TheiaBiophysics.Contagion.contagion_simplicial_order2_critical_mass",
+      "public_line": 36,
+      "public_module": "TheiaBiophysics.Contagion",
+      "quantitative_non_vacuity": "pure_no_data",
+      "scientific_role": "public_flagship",
+      "source_provenance": {
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "canonical_source_revision": "0000000000000000000000000000000000000000",
+        "package": "theia-biophysics",
+        "public_file": "TheiaBiophysics/Contagion.lean",
+        "public_line": 36,
+        "type_ast_sha256": null,
+        "version": "0.1.4"
+      },
+      "stable_id": "urn:theia-biophysics:thm:TheiaBiophysics.Contagion.contagion_simplicial_order2_critical_mass",
+      "stable_identity": "urn:theia-biophysics:thm:TheiaBiophysics.Contagion.contagion_simplicial_order2_critical_mass",
+      "start_line": 36,
+      "type_ast_sha256": null,
+      "value_ast_sha256": null
+    },
+    {
+      "authorship": "primary_source_declaration",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "compiler_or_tactic_generation": "source_declaration",
+      "file": "TheiaBiophysics/Contagion.lean",
+      "is_compiler_auxiliary": false,
+      "kind": "theorem",
+      "mathematical_extent": "law",
+      "module": "TheiaBiophysics.Contagion",
+      "name": "TheiaBiophysics.Contagion.contagion_simplicial_patient_zero_extinction",
+      "package_ownership": {
+        "native_root_prefix": true,
+        "owning_module": "TheiaBiophysics.Contagion",
+        "owning_package": "theia-biophysics",
+        "owning_root_namespace": "TheiaBiophysics"
+      },
+      "public_file": "TheiaBiophysics/Contagion.lean",
+      "public_fqn": "TheiaBiophysics.Contagion.contagion_simplicial_patient_zero_extinction",
+      "public_line": 51,
+      "public_module": "TheiaBiophysics.Contagion",
+      "quantitative_non_vacuity": "pure_no_data",
+      "scientific_role": "public_flagship",
+      "source_provenance": {
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "canonical_source_revision": "0000000000000000000000000000000000000000",
+        "package": "theia-biophysics",
+        "public_file": "TheiaBiophysics/Contagion.lean",
+        "public_line": 51,
+        "type_ast_sha256": null,
+        "version": "0.1.4"
+      },
+      "stable_id": "urn:theia-biophysics:thm:TheiaBiophysics.Contagion.contagion_simplicial_patient_zero_extinction",
+      "stable_identity": "urn:theia-biophysics:thm:TheiaBiophysics.Contagion.contagion_simplicial_patient_zero_extinction",
+      "start_line": 51,
+      "type_ast_sha256": null,
+      "value_ast_sha256": null
+    },
+    {
+      "authorship": "primary_source_declaration",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "compiler_or_tactic_generation": "source_declaration",
+      "file": "TheiaBiophysics/Ecology.lean",
+      "is_compiler_auxiliary": false,
+      "kind": "theorem",
+      "mathematical_extent": "law",
+      "module": "TheiaBiophysics.Ecology",
+      "name": "TheiaBiophysics.Ecology.ecology_gause_competitive_exclusion",
+      "package_ownership": {
+        "native_root_prefix": true,
+        "owning_module": "TheiaBiophysics.Ecology",
+        "owning_package": "theia-biophysics",
+        "owning_root_namespace": "TheiaBiophysics"
+      },
+      "public_file": "TheiaBiophysics/Ecology.lean",
+      "public_fqn": "TheiaBiophysics.Ecology.ecology_gause_competitive_exclusion",
+      "public_line": 49,
+      "public_module": "TheiaBiophysics.Ecology",
+      "quantitative_non_vacuity": "pure_no_data",
+      "scientific_role": "public_flagship",
+      "source_provenance": {
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "canonical_source_revision": "0000000000000000000000000000000000000000",
+        "package": "theia-biophysics",
+        "public_file": "TheiaBiophysics/Ecology.lean",
+        "public_line": 49,
+        "type_ast_sha256": null,
+        "version": "0.1.4"
+      },
+      "stable_id": "urn:theia-biophysics:thm:TheiaBiophysics.Ecology.ecology_gause_competitive_exclusion",
+      "stable_identity": "urn:theia-biophysics:thm:TheiaBiophysics.Ecology.ecology_gause_competitive_exclusion",
+      "start_line": 49,
+      "type_ast_sha256": null,
+      "value_ast_sha256": null
+    },
+    {
+      "authorship": "primary_source_declaration",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "compiler_or_tactic_generation": "source_declaration",
+      "file": "TheiaBiophysics/Ecology.lean",
+      "is_compiler_auxiliary": false,
+      "kind": "theorem",
+      "mathematical_extent": "law",
+      "module": "TheiaBiophysics.Ecology",
+      "name": "TheiaBiophysics.Ecology.ecology_holling_functional_response_isomorphism",
+      "package_ownership": {
+        "native_root_prefix": true,
+        "owning_module": "TheiaBiophysics.Ecology",
+        "owning_package": "theia-biophysics",
+        "owning_root_namespace": "TheiaBiophysics"
+      },
+      "public_file": "TheiaBiophysics/Ecology.lean",
+      "public_fqn": "TheiaBiophysics.Ecology.ecology_holling_functional_response_isomorphism",
+      "public_line": 22,
+      "public_module": "TheiaBiophysics.Ecology",
+      "quantitative_non_vacuity": "pure_no_data",
+      "scientific_role": "public_flagship",
+      "source_provenance": {
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "canonical_source_revision": "0000000000000000000000000000000000000000",
+        "package": "theia-biophysics",
+        "public_file": "TheiaBiophysics/Ecology.lean",
+        "public_line": 22,
+        "type_ast_sha256": null,
+        "version": "0.1.4"
+      },
+      "stable_id": "urn:theia-biophysics:thm:TheiaBiophysics.Ecology.ecology_holling_functional_response_isomorphism",
+      "stable_identity": "urn:theia-biophysics:thm:TheiaBiophysics.Ecology.ecology_holling_functional_response_isomorphism",
+      "start_line": 22,
+      "type_ast_sha256": null,
+      "value_ast_sha256": null
+    },
+    {
+      "authorship": "primary_source_declaration",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "compiler_or_tactic_generation": "source_declaration",
+      "file": "TheiaBiophysics/Ecology.lean",
+      "is_compiler_auxiliary": false,
+      "kind": "theorem",
+      "mathematical_extent": "law",
+      "module": "TheiaBiophysics.Ecology",
+      "name": "TheiaBiophysics.Ecology.ecology_holling_type2_vs_type3_prey_refuge",
+      "package_ownership": {
+        "native_root_prefix": true,
+        "owning_module": "TheiaBiophysics.Ecology",
+        "owning_package": "theia-biophysics",
+        "owning_root_namespace": "TheiaBiophysics"
+      },
+      "public_file": "TheiaBiophysics/Ecology.lean",
+      "public_fqn": "TheiaBiophysics.Ecology.ecology_holling_type2_vs_type3_prey_refuge",
+      "public_line": 36,
+      "public_module": "TheiaBiophysics.Ecology",
+      "quantitative_non_vacuity": "pure_no_data",
+      "scientific_role": "public_flagship",
+      "source_provenance": {
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "canonical_source_revision": "0000000000000000000000000000000000000000",
+        "package": "theia-biophysics",
+        "public_file": "TheiaBiophysics/Ecology.lean",
+        "public_line": 36,
+        "type_ast_sha256": null,
+        "version": "0.1.4"
+      },
+      "stable_id": "urn:theia-biophysics:thm:TheiaBiophysics.Ecology.ecology_holling_type2_vs_type3_prey_refuge",
+      "stable_identity": "urn:theia-biophysics:thm:TheiaBiophysics.Ecology.ecology_holling_type2_vs_type3_prey_refuge",
+      "start_line": 36,
+      "type_ast_sha256": null,
+      "value_ast_sha256": null
+    },
+    {
+      "authorship": "primary_source_declaration",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "compiler_or_tactic_generation": "source_declaration",
+      "file": "TheiaBiophysics/Ecology.lean",
+      "is_compiler_auxiliary": false,
+      "kind": "theorem",
+      "mathematical_extent": "law",
+      "module": "TheiaBiophysics.Ecology",
+      "name": "TheiaBiophysics.Ecology.ecology_keystone_predator_invasion_permanence",
+      "package_ownership": {
+        "native_root_prefix": true,
+        "owning_module": "TheiaBiophysics.Ecology",
+        "owning_package": "theia-biophysics",
+        "owning_root_namespace": "TheiaBiophysics"
+      },
+      "public_file": "TheiaBiophysics/Ecology.lean",
+      "public_fqn": "TheiaBiophysics.Ecology.ecology_keystone_predator_invasion_permanence",
+      "public_line": 63,
+      "public_module": "TheiaBiophysics.Ecology",
+      "quantitative_non_vacuity": "pure_no_data",
+      "scientific_role": "public_flagship",
+      "source_provenance": {
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "canonical_source_revision": "0000000000000000000000000000000000000000",
+        "package": "theia-biophysics",
+        "public_file": "TheiaBiophysics/Ecology.lean",
+        "public_line": 63,
+        "type_ast_sha256": null,
+        "version": "0.1.4"
+      },
+      "stable_id": "urn:theia-biophysics:thm:TheiaBiophysics.Ecology.ecology_keystone_predator_invasion_permanence",
+      "stable_identity": "urn:theia-biophysics:thm:TheiaBiophysics.Ecology.ecology_keystone_predator_invasion_permanence",
+      "start_line": 63,
+      "type_ast_sha256": null,
+      "value_ast_sha256": null
+    },
+    {
+      "authorship": "primary_source_declaration",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "compiler_or_tactic_generation": "source_declaration",
+      "file": "TheiaBiophysics/Ecology.lean",
+      "is_compiler_auxiliary": false,
+      "kind": "theorem",
+      "mathematical_extent": "law",
+      "module": "TheiaBiophysics.Ecology",
+      "name": "TheiaBiophysics.Ecology.ecology_overharvesting_global_extinction",
+      "package_ownership": {
+        "native_root_prefix": true,
+        "owning_module": "TheiaBiophysics.Ecology",
+        "owning_package": "theia-biophysics",
+        "owning_root_namespace": "TheiaBiophysics"
+      },
+      "public_file": "TheiaBiophysics/Ecology.lean",
+      "public_fqn": "TheiaBiophysics.Ecology.ecology_overharvesting_global_extinction",
+      "public_line": 77,
+      "public_module": "TheiaBiophysics.Ecology",
+      "quantitative_non_vacuity": "pure_no_data",
+      "scientific_role": "public_flagship",
+      "source_provenance": {
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "canonical_source_revision": "0000000000000000000000000000000000000000",
+        "package": "theia-biophysics",
+        "public_file": "TheiaBiophysics/Ecology.lean",
+        "public_line": 77,
+        "type_ast_sha256": null,
+        "version": "0.1.4"
+      },
+      "stable_id": "urn:theia-biophysics:thm:TheiaBiophysics.Ecology.ecology_overharvesting_global_extinction",
+      "stable_identity": "urn:theia-biophysics:thm:TheiaBiophysics.Ecology.ecology_overharvesting_global_extinction",
+      "start_line": 77,
+      "type_ast_sha256": null,
+      "value_ast_sha256": null
+    },
+    {
+      "authorship": "primary_source_declaration",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "compiler_or_tactic_generation": "source_declaration",
+      "file": "TheiaBiophysics/GeneticOriginsReconciled.lean",
+      "is_compiler_auxiliary": false,
+      "kind": "theorem",
+      "mathematical_extent": "law",
+      "module": "TheiaBiophysics.GeneticOriginsReconciled",
+      "name": "TheiaBiophysics.GeneticOriginsReconciled.arche_divisive_odd_parity_equivariance",
+      "package_ownership": {
+        "native_root_prefix": true,
+        "owning_module": "TheiaBiophysics.GeneticOriginsReconciled",
+        "owning_package": "theia-biophysics",
+        "owning_root_namespace": "TheiaBiophysics"
+      },
+      "public_file": "TheiaBiophysics/GeneticOriginsReconciled.lean",
+      "public_fqn": "TheiaBiophysics.GeneticOriginsReconciled.arche_divisive_odd_parity_equivariance",
+      "public_line": 522,
+      "public_module": "TheiaBiophysics.GeneticOriginsReconciled",
+      "quantitative_non_vacuity": "pure_no_data",
+      "scientific_role": "public_flagship",
+      "source_provenance": {
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "canonical_source_revision": "0000000000000000000000000000000000000000",
+        "package": "theia-biophysics",
+        "public_file": "TheiaBiophysics/GeneticOriginsReconciled.lean",
+        "public_line": 522,
+        "type_ast_sha256": null,
+        "version": "0.1.4"
+      },
+      "stable_id": "urn:theia-biophysics:thm:TheiaBiophysics.GeneticOriginsReconciled.arche_divisive_odd_parity_equivariance",
+      "stable_identity": "urn:theia-biophysics:thm:TheiaBiophysics.GeneticOriginsReconciled.arche_divisive_odd_parity_equivariance",
+      "start_line": 522,
+      "type_ast_sha256": null,
+      "value_ast_sha256": null
+    },
+    {
+      "authorship": "primary_source_declaration",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "compiler_or_tactic_generation": "source_declaration",
+      "file": "TheiaBiophysics/GeneticOriginsReconciled.lean",
+      "is_compiler_auxiliary": false,
+      "kind": "theorem",
+      "mathematical_extent": "point",
+      "module": "TheiaBiophysics.GeneticOriginsReconciled",
+      "name": "TheiaBiophysics.GeneticOriginsReconciled.arche_divisive_prion_m6_vs_m8_shunt_filter",
+      "package_ownership": {
+        "native_root_prefix": true,
+        "owning_module": "TheiaBiophysics.GeneticOriginsReconciled",
+        "owning_package": "theia-biophysics",
+        "owning_root_namespace": "TheiaBiophysics"
+      },
+      "public_file": "TheiaBiophysics/GeneticOriginsReconciled.lean",
+      "public_fqn": "TheiaBiophysics.GeneticOriginsReconciled.arche_divisive_prion_m6_vs_m8_shunt_filter",
+      "public_line": 593,
+      "public_module": "TheiaBiophysics.GeneticOriginsReconciled",
+      "quantitative_non_vacuity": "witnessed",
+      "scientific_role": "public_flagship",
+      "source_provenance": {
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "canonical_source_revision": "0000000000000000000000000000000000000000",
+        "package": "theia-biophysics",
+        "public_file": "TheiaBiophysics/GeneticOriginsReconciled.lean",
+        "public_line": 593,
+        "type_ast_sha256": null,
+        "version": "0.1.4"
+      },
+      "stable_id": "urn:theia-biophysics:thm:TheiaBiophysics.GeneticOriginsReconciled.arche_divisive_prion_m6_vs_m8_shunt_filter",
+      "stable_identity": "urn:theia-biophysics:thm:TheiaBiophysics.GeneticOriginsReconciled.arche_divisive_prion_m6_vs_m8_shunt_filter",
+      "start_line": 593,
+      "type_ast_sha256": null,
+      "value_ast_sha256": null
+    },
+    {
+      "authorship": "primary_source_declaration",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "compiler_or_tactic_generation": "source_declaration",
+      "file": "TheiaBiophysics/GeneticOriginsReconciled.lean",
+      "is_compiler_auxiliary": false,
+      "kind": "theorem",
+      "mathematical_extent": "law",
+      "module": "TheiaBiophysics.GeneticOriginsReconciled",
+      "name": "TheiaBiophysics.GeneticOriginsReconciled.arche_divisive_wing_reset_with_impedance_bonus",
+      "package_ownership": {
+        "native_root_prefix": true,
+        "owning_module": "TheiaBiophysics.GeneticOriginsReconciled",
+        "owning_package": "theia-biophysics",
+        "owning_root_namespace": "TheiaBiophysics"
+      },
+      "public_file": "TheiaBiophysics/GeneticOriginsReconciled.lean",
+      "public_fqn": "TheiaBiophysics.GeneticOriginsReconciled.arche_divisive_wing_reset_with_impedance_bonus",
+      "public_line": 550,
+      "public_module": "TheiaBiophysics.GeneticOriginsReconciled",
+      "quantitative_non_vacuity": "pure_no_data",
+      "scientific_role": "public_flagship",
+      "source_provenance": {
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "canonical_source_revision": "0000000000000000000000000000000000000000",
+        "package": "theia-biophysics",
+        "public_file": "TheiaBiophysics/GeneticOriginsReconciled.lean",
+        "public_line": 550,
+        "type_ast_sha256": null,
+        "version": "0.1.4"
+      },
+      "stable_id": "urn:theia-biophysics:thm:TheiaBiophysics.GeneticOriginsReconciled.arche_divisive_wing_reset_with_impedance_bonus",
+      "stable_identity": "urn:theia-biophysics:thm:TheiaBiophysics.GeneticOriginsReconciled.arche_divisive_wing_reset_with_impedance_bonus",
+      "start_line": 550,
+      "type_ast_sha256": null,
+      "value_ast_sha256": null
+    },
+    {
+      "authorship": "primary_source_declaration",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "compiler_or_tactic_generation": "source_declaration",
+      "file": "TheiaBiophysics/GeneticOriginsReconciled.lean",
+      "is_compiler_auxiliary": false,
+      "kind": "theorem",
+      "mathematical_extent": "law",
+      "module": "TheiaBiophysics.GeneticOriginsReconciled",
+      "name": "TheiaBiophysics.GeneticOriginsReconciled.arche_exit_tunnel_ratio_transfer_vs_amplitude_bound",
+      "package_ownership": {
+        "native_root_prefix": true,
+        "owning_module": "TheiaBiophysics.GeneticOriginsReconciled",
+        "owning_package": "theia-biophysics",
+        "owning_root_namespace": "TheiaBiophysics"
+      },
+      "public_file": "TheiaBiophysics/GeneticOriginsReconciled.lean",
+      "public_fqn": "TheiaBiophysics.GeneticOriginsReconciled.arche_exit_tunnel_ratio_transfer_vs_amplitude_bound",
+      "public_line": 575,
+      "public_module": "TheiaBiophysics.GeneticOriginsReconciled",
+      "quantitative_non_vacuity": "pure_no_data",
+      "scientific_role": "public_flagship",
+      "source_provenance": {
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "canonical_source_revision": "0000000000000000000000000000000000000000",
+        "package": "theia-biophysics",
+        "public_file": "TheiaBiophysics/GeneticOriginsReconciled.lean",
+        "public_line": 575,
+        "type_ast_sha256": null,
+        "version": "0.1.4"
+      },
+      "stable_id": "urn:theia-biophysics:thm:TheiaBiophysics.GeneticOriginsReconciled.arche_exit_tunnel_ratio_transfer_vs_amplitude_bound",
+      "stable_identity": "urn:theia-biophysics:thm:TheiaBiophysics.GeneticOriginsReconciled.arche_exit_tunnel_ratio_transfer_vs_amplitude_bound",
+      "start_line": 575,
+      "type_ast_sha256": null,
+      "value_ast_sha256": null
+    },
+    {
+      "authorship": "primary_source_declaration",
+      "axioms": [],
+      "compiler_or_tactic_generation": "source_declaration",
+      "file": "TheiaBiophysics/GeneticOriginsReconciled.lean",
+      "is_compiler_auxiliary": false,
+      "kind": "theorem",
+      "mathematical_extent": "point",
+      "module": "TheiaBiophysics.GeneticOriginsReconciled",
+      "name": "TheiaBiophysics.GeneticOriginsReconciled.conformerDegree8_Z11_exact_154_and_twoConformer_165",
+      "package_ownership": {
+        "native_root_prefix": true,
+        "owning_module": "TheiaBiophysics.GeneticOriginsReconciled",
+        "owning_package": "theia-biophysics",
+        "owning_root_namespace": "TheiaBiophysics"
+      },
+      "public_file": "TheiaBiophysics/GeneticOriginsReconciled.lean",
+      "public_fqn": "TheiaBiophysics.GeneticOriginsReconciled.conformerDegree8_Z11_exact_154_and_twoConformer_165",
+      "public_line": 173,
+      "public_module": "TheiaBiophysics.GeneticOriginsReconciled",
+      "quantitative_non_vacuity": "witnessed",
+      "scientific_role": "public_flagship",
+      "source_provenance": {
+        "axioms": [],
+        "canonical_source_revision": "0000000000000000000000000000000000000000",
+        "package": "theia-biophysics",
+        "public_file": "TheiaBiophysics/GeneticOriginsReconciled.lean",
+        "public_line": 173,
+        "type_ast_sha256": null,
+        "version": "0.1.4"
+      },
+      "stable_id": "urn:theia-biophysics:thm:TheiaBiophysics.GeneticOriginsReconciled.conformerDegree8_Z11_exact_154_and_twoConformer_165",
+      "stable_identity": "urn:theia-biophysics:thm:TheiaBiophysics.GeneticOriginsReconciled.conformerDegree8_Z11_exact_154_and_twoConformer_165",
+      "start_line": 173,
+      "type_ast_sha256": null,
+      "value_ast_sha256": null
+    },
+    {
+      "authorship": "primary_source_declaration",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "compiler_or_tactic_generation": "source_declaration",
+      "file": "TheiaBiophysics/GeneticOriginsReconciled.lean",
+      "is_compiler_auxiliary": false,
+      "kind": "theorem",
+      "mathematical_extent": "law",
+      "module": "TheiaBiophysics.GeneticOriginsReconciled",
+      "name": "TheiaBiophysics.GeneticOriginsReconciled.coprimeVernier_allPairs_completeness_vs_equalPeriod_stall",
+      "package_ownership": {
+        "native_root_prefix": true,
+        "owning_module": "TheiaBiophysics.GeneticOriginsReconciled",
+        "owning_package": "theia-biophysics",
+        "owning_root_namespace": "TheiaBiophysics"
+      },
+      "public_file": "TheiaBiophysics/GeneticOriginsReconciled.lean",
+      "public_fqn": "TheiaBiophysics.GeneticOriginsReconciled.coprimeVernier_allPairs_completeness_vs_equalPeriod_stall",
+      "public_line": 383,
+      "public_module": "TheiaBiophysics.GeneticOriginsReconciled",
+      "quantitative_non_vacuity": "pure_no_data",
+      "scientific_role": "public_flagship",
+      "source_provenance": {
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "canonical_source_revision": "0000000000000000000000000000000000000000",
+        "package": "theia-biophysics",
+        "public_file": "TheiaBiophysics/GeneticOriginsReconciled.lean",
+        "public_line": 383,
+        "type_ast_sha256": null,
+        "version": "0.1.4"
+      },
+      "stable_id": "urn:theia-biophysics:thm:TheiaBiophysics.GeneticOriginsReconciled.coprimeVernier_allPairs_completeness_vs_equalPeriod_stall",
+      "stable_identity": "urn:theia-biophysics:thm:TheiaBiophysics.GeneticOriginsReconciled.coprimeVernier_allPairs_completeness_vs_equalPeriod_stall",
+      "start_line": 383,
+      "type_ast_sha256": null,
+      "value_ast_sha256": null
+    },
+    {
+      "authorship": "primary_source_declaration",
+      "axioms": [],
+      "compiler_or_tactic_generation": "source_declaration",
+      "file": "TheiaBiophysics/GeneticOriginsReconciled.lean",
+      "is_compiler_auxiliary": false,
+      "kind": "def",
+      "mathematical_extent": "structural",
+      "module": "TheiaBiophysics.GeneticOriginsReconciled",
+      "name": "TheiaBiophysics.GeneticOriginsReconciled.countTriples11",
+      "package_ownership": {
+        "native_root_prefix": true,
+        "owning_module": "TheiaBiophysics.GeneticOriginsReconciled",
+        "owning_package": "theia-biophysics",
+        "owning_root_namespace": "TheiaBiophysics"
+      },
+      "public_file": "TheiaBiophysics/GeneticOriginsReconciled.lean",
+      "public_fqn": "TheiaBiophysics.GeneticOriginsReconciled.countTriples11",
+      "public_line": 160,
+      "public_module": "TheiaBiophysics.GeneticOriginsReconciled",
+      "quantitative_non_vacuity": "not_applicable",
+      "scientific_role": "public_flagship",
+      "source_provenance": {
+        "axioms": [],
+        "canonical_source_revision": "0000000000000000000000000000000000000000",
+        "package": "theia-biophysics",
+        "public_file": "TheiaBiophysics/GeneticOriginsReconciled.lean",
+        "public_line": 160,
+        "type_ast_sha256": null,
+        "version": "0.1.4"
+      },
+      "stable_id": "urn:theia-biophysics:def:TheiaBiophysics.GeneticOriginsReconciled.countTriples11",
+      "stable_identity": "urn:theia-biophysics:def:TheiaBiophysics.GeneticOriginsReconciled.countTriples11",
+      "start_line": 160,
+      "type_ast_sha256": null,
+      "value_ast_sha256": null
+    },
+    {
+      "authorship": "primary_source_declaration",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "compiler_or_tactic_generation": "source_declaration",
+      "file": "TheiaBiophysics/GeneticOriginsReconciled.lean",
+      "is_compiler_auxiliary": false,
+      "kind": "theorem",
+      "mathematical_extent": "law",
+      "module": "TheiaBiophysics.GeneticOriginsReconciled",
+      "name": "TheiaBiophysics.GeneticOriginsReconciled.destructiveWingInterference_exact_zero_reset",
+      "package_ownership": {
+        "native_root_prefix": true,
+        "owning_module": "TheiaBiophysics.GeneticOriginsReconciled",
+        "owning_package": "theia-biophysics",
+        "owning_root_namespace": "TheiaBiophysics"
+      },
+      "public_file": "TheiaBiophysics/GeneticOriginsReconciled.lean",
+      "public_fqn": "TheiaBiophysics.GeneticOriginsReconciled.destructiveWingInterference_exact_zero_reset",
+      "public_line": 101,
+      "public_module": "TheiaBiophysics.GeneticOriginsReconciled",
+      "quantitative_non_vacuity": "pure_no_data",
+      "scientific_role": "public_flagship",
+      "source_provenance": {
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "canonical_source_revision": "0000000000000000000000000000000000000000",
+        "package": "theia-biophysics",
+        "public_file": "TheiaBiophysics/GeneticOriginsReconciled.lean",
+        "public_line": 101,
+        "type_ast_sha256": null,
+        "version": "0.1.4"
+      },
+      "stable_id": "urn:theia-biophysics:thm:TheiaBiophysics.GeneticOriginsReconciled.destructiveWingInterference_exact_zero_reset",
+      "stable_identity": "urn:theia-biophysics:thm:TheiaBiophysics.GeneticOriginsReconciled.destructiveWingInterference_exact_zero_reset",
+      "start_line": 101,
+      "type_ast_sha256": null,
+      "value_ast_sha256": null
+    },
+    {
+      "authorship": "primary_source_declaration",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "compiler_or_tactic_generation": "source_declaration",
+      "file": "TheiaBiophysics/GeneticOriginsReconciled.lean",
+      "is_compiler_auxiliary": false,
+      "kind": "theorem",
+      "mathematical_extent": "law",
+      "module": "TheiaBiophysics.GeneticOriginsReconciled",
+      "name": "TheiaBiophysics.GeneticOriginsReconciled.diploidHydrolysis_survivalDominance_over_haploid",
+      "package_ownership": {
+        "native_root_prefix": true,
+        "owning_module": "TheiaBiophysics.GeneticOriginsReconciled",
+        "owning_package": "theia-biophysics",
+        "owning_root_namespace": "TheiaBiophysics"
+      },
+      "public_file": "TheiaBiophysics/GeneticOriginsReconciled.lean",
+      "public_fqn": "TheiaBiophysics.GeneticOriginsReconciled.diploidHydrolysis_survivalDominance_over_haploid",
+      "public_line": 458,
+      "public_module": "TheiaBiophysics.GeneticOriginsReconciled",
+      "quantitative_non_vacuity": "pure_no_data",
+      "scientific_role": "public_flagship",
+      "source_provenance": {
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "canonical_source_revision": "0000000000000000000000000000000000000000",
+        "package": "theia-biophysics",
+        "public_file": "TheiaBiophysics/GeneticOriginsReconciled.lean",
+        "public_line": 458,
+        "type_ast_sha256": null,
+        "version": "0.1.4"
+      },
+      "stable_id": "urn:theia-biophysics:thm:TheiaBiophysics.GeneticOriginsReconciled.diploidHydrolysis_survivalDominance_over_haploid",
+      "stable_identity": "urn:theia-biophysics:thm:TheiaBiophysics.GeneticOriginsReconciled.diploidHydrolysis_survivalDominance_over_haploid",
+      "start_line": 458,
+      "type_ast_sha256": null,
+      "value_ast_sha256": null
+    },
+    {
+      "authorship": "primary_source_declaration",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "compiler_or_tactic_generation": "source_declaration",
+      "file": "TheiaBiophysics/GeneticOriginsReconciled.lean",
+      "is_compiler_auxiliary": false,
+      "kind": "theorem",
+      "mathematical_extent": "law",
+      "module": "TheiaBiophysics.GeneticOriginsReconciled",
+      "name": "TheiaBiophysics.GeneticOriginsReconciled.evenOrder_pairwise_loses_strandPolarity",
+      "package_ownership": {
+        "native_root_prefix": true,
+        "owning_module": "TheiaBiophysics.GeneticOriginsReconciled",
+        "owning_package": "theia-biophysics",
+        "owning_root_namespace": "TheiaBiophysics"
+      },
+      "public_file": "TheiaBiophysics/GeneticOriginsReconciled.lean",
+      "public_fqn": "TheiaBiophysics.GeneticOriginsReconciled.evenOrder_pairwise_loses_strandPolarity",
+      "public_line": 210,
+      "public_module": "TheiaBiophysics.GeneticOriginsReconciled",
+      "quantitative_non_vacuity": "pure_no_data",
+      "scientific_role": "public_flagship",
+      "source_provenance": {
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "canonical_source_revision": "0000000000000000000000000000000000000000",
+        "package": "theia-biophysics",
+        "public_file": "TheiaBiophysics/GeneticOriginsReconciled.lean",
+        "public_line": 210,
+        "type_ast_sha256": null,
+        "version": "0.1.4"
+      },
+      "stable_id": "urn:theia-biophysics:thm:TheiaBiophysics.GeneticOriginsReconciled.evenOrder_pairwise_loses_strandPolarity",
+      "stable_identity": "urn:theia-biophysics:thm:TheiaBiophysics.GeneticOriginsReconciled.evenOrder_pairwise_loses_strandPolarity",
+      "start_line": 210,
+      "type_ast_sha256": null,
+      "value_ast_sha256": null
+    },
+    {
+      "authorship": "primary_source_declaration",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "compiler_or_tactic_generation": "source_declaration",
+      "file": "TheiaBiophysics/GeneticOriginsReconciled.lean",
+      "is_compiler_auxiliary": false,
+      "kind": "theorem",
+      "mathematical_extent": "law",
+      "module": "TheiaBiophysics.GeneticOriginsReconciled",
+      "name": "TheiaBiophysics.GeneticOriginsReconciled.exitTunnel_linearVsQuadratic_shielding_iff",
+      "package_ownership": {
+        "native_root_prefix": true,
+        "owning_module": "TheiaBiophysics.GeneticOriginsReconciled",
+        "owning_package": "theia-biophysics",
+        "owning_root_namespace": "TheiaBiophysics"
+      },
+      "public_file": "TheiaBiophysics/GeneticOriginsReconciled.lean",
+      "public_fqn": "TheiaBiophysics.GeneticOriginsReconciled.exitTunnel_linearVsQuadratic_shielding_iff",
+      "public_line": 358,
+      "public_module": "TheiaBiophysics.GeneticOriginsReconciled",
+      "quantitative_non_vacuity": "pure_no_data",
+      "scientific_role": "public_flagship",
+      "source_provenance": {
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "canonical_source_revision": "0000000000000000000000000000000000000000",
+        "package": "theia-biophysics",
+        "public_file": "TheiaBiophysics/GeneticOriginsReconciled.lean",
+        "public_line": 358,
+        "type_ast_sha256": null,
+        "version": "0.1.4"
+      },
+      "stable_id": "urn:theia-biophysics:thm:TheiaBiophysics.GeneticOriginsReconciled.exitTunnel_linearVsQuadratic_shielding_iff",
+      "stable_identity": "urn:theia-biophysics:thm:TheiaBiophysics.GeneticOriginsReconciled.exitTunnel_linearVsQuadratic_shielding_iff",
+      "start_line": 358,
+      "type_ast_sha256": null,
+      "value_ast_sha256": null
+    },
+    {
+      "authorship": "primary_source_declaration",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "compiler_or_tactic_generation": "source_declaration",
+      "file": "TheiaBiophysics/GeneticOriginsReconciled.lean",
+      "is_compiler_auxiliary": false,
+      "kind": "def",
+      "mathematical_extent": "structural",
+      "module": "TheiaBiophysics.GeneticOriginsReconciled",
+      "name": "TheiaBiophysics.GeneticOriginsReconciled.hardClip",
+      "package_ownership": {
+        "native_root_prefix": true,
+        "owning_module": "TheiaBiophysics.GeneticOriginsReconciled",
+        "owning_package": "theia-biophysics",
+        "owning_root_namespace": "TheiaBiophysics"
+      },
+      "public_file": "TheiaBiophysics/GeneticOriginsReconciled.lean",
+      "public_fqn": "TheiaBiophysics.GeneticOriginsReconciled.hardClip",
+      "public_line": 40,
+      "public_module": "TheiaBiophysics.GeneticOriginsReconciled",
+      "quantitative_non_vacuity": "not_applicable",
+      "scientific_role": "public_flagship",
+      "source_provenance": {
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "canonical_source_revision": "0000000000000000000000000000000000000000",
+        "package": "theia-biophysics",
+        "public_file": "TheiaBiophysics/GeneticOriginsReconciled.lean",
+        "public_line": 40,
+        "type_ast_sha256": null,
+        "version": "0.1.4"
+      },
+      "stable_id": "urn:theia-biophysics:def:TheiaBiophysics.GeneticOriginsReconciled.hardClip",
+      "stable_identity": "urn:theia-biophysics:def:TheiaBiophysics.GeneticOriginsReconciled.hardClip",
+      "start_line": 40,
+      "type_ast_sha256": null,
+      "value_ast_sha256": null
+    },
+    {
+      "authorship": "primary_source_declaration",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "compiler_or_tactic_generation": "source_declaration",
+      "file": "TheiaBiophysics/GeneticOriginsReconciled.lean",
+      "is_compiler_auxiliary": false,
+      "kind": "def",
+      "mathematical_extent": "structural",
+      "module": "TheiaBiophysics.GeneticOriginsReconciled",
+      "name": "TheiaBiophysics.GeneticOriginsReconciled.hardClipPrionStep",
+      "package_ownership": {
+        "native_root_prefix": true,
+        "owning_module": "TheiaBiophysics.GeneticOriginsReconciled",
+        "owning_package": "theia-biophysics",
+        "owning_root_namespace": "TheiaBiophysics"
+      },
+      "public_file": "TheiaBiophysics/GeneticOriginsReconciled.lean",
+      "public_fqn": "TheiaBiophysics.GeneticOriginsReconciled.hardClipPrionStep",
+      "public_line": 43,
+      "public_module": "TheiaBiophysics.GeneticOriginsReconciled",
+      "quantitative_non_vacuity": "not_applicable",
+      "scientific_role": "public_flagship",
+      "source_provenance": {
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "canonical_source_revision": "0000000000000000000000000000000000000000",
+        "package": "theia-biophysics",
+        "public_file": "TheiaBiophysics/GeneticOriginsReconciled.lean",
+        "public_line": 43,
+        "type_ast_sha256": null,
+        "version": "0.1.4"
+      },
+      "stable_id": "urn:theia-biophysics:def:TheiaBiophysics.GeneticOriginsReconciled.hardClipPrionStep",
+      "stable_identity": "urn:theia-biophysics:def:TheiaBiophysics.GeneticOriginsReconciled.hardClipPrionStep",
+      "start_line": 43,
+      "type_ast_sha256": null,
+      "value_ast_sha256": null
+    },
+    {
+      "authorship": "primary_source_declaration",
+      "axioms": [],
+      "compiler_or_tactic_generation": "source_declaration",
+      "file": "TheiaBiophysics/GeneticOriginsReconciled.lean",
+      "is_compiler_auxiliary": false,
+      "kind": "def",
+      "mathematical_extent": "structural",
+      "module": "TheiaBiophysics.GeneticOriginsReconciled",
+      "name": "TheiaBiophysics.GeneticOriginsReconciled.hasTwoHopWedge11",
+      "package_ownership": {
+        "native_root_prefix": true,
+        "owning_module": "TheiaBiophysics.GeneticOriginsReconciled",
+        "owning_package": "theia-biophysics",
+        "owning_root_namespace": "TheiaBiophysics"
+      },
+      "public_file": "TheiaBiophysics/GeneticOriginsReconciled.lean",
+      "public_fqn": "TheiaBiophysics.GeneticOriginsReconciled.hasTwoHopWedge11",
+      "public_line": 149,
+      "public_module": "TheiaBiophysics.GeneticOriginsReconciled",
+      "quantitative_non_vacuity": "not_applicable",
+      "scientific_role": "public_flagship",
+      "source_provenance": {
+        "axioms": [],
+        "canonical_source_revision": "0000000000000000000000000000000000000000",
+        "package": "theia-biophysics",
+        "public_file": "TheiaBiophysics/GeneticOriginsReconciled.lean",
+        "public_line": 149,
+        "type_ast_sha256": null,
+        "version": "0.1.4"
+      },
+      "stable_id": "urn:theia-biophysics:def:TheiaBiophysics.GeneticOriginsReconciled.hasTwoHopWedge11",
+      "stable_identity": "urn:theia-biophysics:def:TheiaBiophysics.GeneticOriginsReconciled.hasTwoHopWedge11",
+      "start_line": 149,
+      "type_ast_sha256": null,
+      "value_ast_sha256": null
+    },
+    {
+      "authorship": "primary_source_declaration",
+      "axioms": [],
+      "compiler_or_tactic_generation": "source_declaration",
+      "file": "TheiaBiophysics/GeneticOriginsReconciled.lean",
+      "is_compiler_auxiliary": false,
+      "kind": "def",
+      "mathematical_extent": "structural",
+      "module": "TheiaBiophysics.GeneticOriginsReconciled",
+      "name": "TheiaBiophysics.GeneticOriginsReconciled.helicalAdj11",
+      "package_ownership": {
+        "native_root_prefix": true,
+        "owning_module": "TheiaBiophysics.GeneticOriginsReconciled",
+        "owning_package": "theia-biophysics",
+        "owning_root_namespace": "TheiaBiophysics"
+      },
+      "public_file": "TheiaBiophysics/GeneticOriginsReconciled.lean",
+      "public_fqn": "TheiaBiophysics.GeneticOriginsReconciled.helicalAdj11",
+      "public_line": 143,
+      "public_module": "TheiaBiophysics.GeneticOriginsReconciled",
+      "quantitative_non_vacuity": "not_applicable",
+      "scientific_role": "public_flagship",
+      "source_provenance": {
+        "axioms": [],
+        "canonical_source_revision": "0000000000000000000000000000000000000000",
+        "package": "theia-biophysics",
+        "public_file": "TheiaBiophysics/GeneticOriginsReconciled.lean",
+        "public_line": 143,
+        "type_ast_sha256": null,
+        "version": "0.1.4"
+      },
+      "stable_id": "urn:theia-biophysics:def:TheiaBiophysics.GeneticOriginsReconciled.helicalAdj11",
+      "stable_identity": "urn:theia-biophysics:def:TheiaBiophysics.GeneticOriginsReconciled.helicalAdj11",
+      "start_line": 143,
+      "type_ast_sha256": null,
+      "value_ast_sha256": null
+    },
+    {
+      "authorship": "primary_source_declaration",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "compiler_or_tactic_generation": "source_declaration",
+      "file": "TheiaBiophysics/GeneticOriginsReconciled.lean",
+      "is_compiler_auxiliary": false,
+      "kind": "theorem",
+      "mathematical_extent": "law",
+      "module": "TheiaBiophysics.GeneticOriginsReconciled",
+      "name": "TheiaBiophysics.GeneticOriginsReconciled.internalizedHoneycomb_multiDomain_incidence_bound",
+      "package_ownership": {
+        "native_root_prefix": true,
+        "owning_module": "TheiaBiophysics.GeneticOriginsReconciled",
+        "owning_package": "theia-biophysics",
+        "owning_root_namespace": "TheiaBiophysics"
+      },
+      "public_file": "TheiaBiophysics/GeneticOriginsReconciled.lean",
+      "public_fqn": "TheiaBiophysics.GeneticOriginsReconciled.internalizedHoneycomb_multiDomain_incidence_bound",
+      "public_line": 409,
+      "public_module": "TheiaBiophysics.GeneticOriginsReconciled",
+      "quantitative_non_vacuity": "pure_no_data",
+      "scientific_role": "public_flagship",
+      "source_provenance": {
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "canonical_source_revision": "0000000000000000000000000000000000000000",
+        "package": "theia-biophysics",
+        "public_file": "TheiaBiophysics/GeneticOriginsReconciled.lean",
+        "public_line": 409,
+        "type_ast_sha256": null,
+        "version": "0.1.4"
+      },
+      "stable_id": "urn:theia-biophysics:thm:TheiaBiophysics.GeneticOriginsReconciled.internalizedHoneycomb_multiDomain_incidence_bound",
+      "stable_identity": "urn:theia-biophysics:thm:TheiaBiophysics.GeneticOriginsReconciled.internalizedHoneycomb_multiDomain_incidence_bound",
+      "start_line": 409,
+      "type_ast_sha256": null,
+      "value_ast_sha256": null
+    },
+    {
+      "authorship": "primary_source_declaration",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "compiler_or_tactic_generation": "source_declaration",
+      "file": "TheiaBiophysics/GeneticOriginsReconciled.lean",
+      "is_compiler_auxiliary": false,
+      "kind": "theorem",
+      "mathematical_extent": "law",
+      "module": "TheiaBiophysics.GeneticOriginsReconciled",
+      "name": "TheiaBiophysics.GeneticOriginsReconciled.isothermalChiralHelicase_saturated_threshold_iff",
+      "package_ownership": {
+        "native_root_prefix": true,
+        "owning_module": "TheiaBiophysics.GeneticOriginsReconciled",
+        "owning_package": "theia-biophysics",
+        "owning_root_namespace": "TheiaBiophysics"
+      },
+      "public_file": "TheiaBiophysics/GeneticOriginsReconciled.lean",
+      "public_fqn": "TheiaBiophysics.GeneticOriginsReconciled.isothermalChiralHelicase_saturated_threshold_iff",
+      "public_line": 280,
+      "public_module": "TheiaBiophysics.GeneticOriginsReconciled",
+      "quantitative_non_vacuity": "pure_no_data",
+      "scientific_role": "public_flagship",
+      "source_provenance": {
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "canonical_source_revision": "0000000000000000000000000000000000000000",
+        "package": "theia-biophysics",
+        "public_file": "TheiaBiophysics/GeneticOriginsReconciled.lean",
+        "public_line": 280,
+        "type_ast_sha256": null,
+        "version": "0.1.4"
+      },
+      "stable_id": "urn:theia-biophysics:thm:TheiaBiophysics.GeneticOriginsReconciled.isothermalChiralHelicase_saturated_threshold_iff",
+      "stable_identity": "urn:theia-biophysics:thm:TheiaBiophysics.GeneticOriginsReconciled.isothermalChiralHelicase_saturated_threshold_iff",
+      "start_line": 280,
+      "type_ast_sha256": null,
+      "value_ast_sha256": null
+    },
+    {
+      "authorship": "primary_source_declaration",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "compiler_or_tactic_generation": "source_declaration",
+      "file": "TheiaBiophysics/GeneticOriginsReconciled.lean",
+      "is_compiler_auxiliary": false,
+      "kind": "theorem",
+      "mathematical_extent": "law",
+      "module": "TheiaBiophysics.GeneticOriginsReconciled",
+      "name": "TheiaBiophysics.GeneticOriginsReconciled.isothermalChiralHelicase_unsaturated_threshold_iff",
+      "package_ownership": {
+        "native_root_prefix": true,
+        "owning_module": "TheiaBiophysics.GeneticOriginsReconciled",
+        "owning_package": "theia-biophysics",
+        "owning_root_namespace": "TheiaBiophysics"
+      },
+      "public_file": "TheiaBiophysics/GeneticOriginsReconciled.lean",
+      "public_fqn": "TheiaBiophysics.GeneticOriginsReconciled.isothermalChiralHelicase_unsaturated_threshold_iff",
+      "public_line": 322,
+      "public_module": "TheiaBiophysics.GeneticOriginsReconciled",
+      "quantitative_non_vacuity": "pure_no_data",
+      "scientific_role": "public_flagship",
+      "source_provenance": {
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "canonical_source_revision": "0000000000000000000000000000000000000000",
+        "package": "theia-biophysics",
+        "public_file": "TheiaBiophysics/GeneticOriginsReconciled.lean",
+        "public_line": 322,
+        "type_ast_sha256": null,
+        "version": "0.1.4"
+      },
+      "stable_id": "urn:theia-biophysics:thm:TheiaBiophysics.GeneticOriginsReconciled.isothermalChiralHelicase_unsaturated_threshold_iff",
+      "stable_identity": "urn:theia-biophysics:thm:TheiaBiophysics.GeneticOriginsReconciled.isothermalChiralHelicase_unsaturated_threshold_iff",
+      "start_line": 322,
+      "type_ast_sha256": null,
+      "value_ast_sha256": null
+    },
+    {
+      "authorship": "primary_source_declaration",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "compiler_or_tactic_generation": "source_declaration",
+      "file": "TheiaBiophysics/GeneticOriginsReconciled.lean",
+      "is_compiler_auxiliary": false,
+      "kind": "theorem",
+      "mathematical_extent": "law",
+      "module": "TheiaBiophysics.GeneticOriginsReconciled",
+      "name": "TheiaBiophysics.GeneticOriginsReconciled.monomial_vs_arche_divisive_diamond_separation",
+      "package_ownership": {
+        "native_root_prefix": true,
+        "owning_module": "TheiaBiophysics.GeneticOriginsReconciled",
+        "owning_package": "theia-biophysics",
+        "owning_root_namespace": "TheiaBiophysics"
+      },
+      "public_file": "TheiaBiophysics/GeneticOriginsReconciled.lean",
+      "public_fqn": "TheiaBiophysics.GeneticOriginsReconciled.monomial_vs_arche_divisive_diamond_separation",
+      "public_line": 486,
+      "public_module": "TheiaBiophysics.GeneticOriginsReconciled",
+      "quantitative_non_vacuity": "pure_no_data",
+      "scientific_role": "public_flagship",
+      "source_provenance": {
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "canonical_source_revision": "0000000000000000000000000000000000000000",
+        "package": "theia-biophysics",
+        "public_file": "TheiaBiophysics/GeneticOriginsReconciled.lean",
+        "public_line": 486,
+        "type_ast_sha256": null,
+        "version": "0.1.4"
+      },
+      "stable_id": "urn:theia-biophysics:thm:TheiaBiophysics.GeneticOriginsReconciled.monomial_vs_arche_divisive_diamond_separation",
+      "stable_identity": "urn:theia-biophysics:thm:TheiaBiophysics.GeneticOriginsReconciled.monomial_vs_arche_divisive_diamond_separation",
+      "start_line": 486,
+      "type_ast_sha256": null,
+      "value_ast_sha256": null
+    },
+    {
+      "authorship": "primary_source_declaration",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "compiler_or_tactic_generation": "source_declaration",
+      "file": "TheiaBiophysics/GeneticOriginsReconciled.lean",
+      "is_compiler_auxiliary": false,
+      "kind": "theorem",
+      "mathematical_extent": "law",
+      "module": "TheiaBiophysics.GeneticOriginsReconciled",
+      "name": "TheiaBiophysics.GeneticOriginsReconciled.monomial_vs_arche_divisive_separation_witness",
+      "package_ownership": {
+        "native_root_prefix": true,
+        "owning_module": "TheiaBiophysics.GeneticOriginsReconciled",
+        "owning_package": "theia-biophysics",
+        "owning_root_namespace": "TheiaBiophysics"
+      },
+      "public_file": "TheiaBiophysics/GeneticOriginsReconciled.lean",
+      "public_fqn": "TheiaBiophysics.GeneticOriginsReconciled.monomial_vs_arche_divisive_separation_witness",
+      "public_line": 510,
+      "public_module": "TheiaBiophysics.GeneticOriginsReconciled",
+      "quantitative_non_vacuity": "witnessed",
+      "scientific_role": "validation_fixture",
+      "source_provenance": {
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "canonical_source_revision": "0000000000000000000000000000000000000000",
+        "package": "theia-biophysics",
+        "public_file": "TheiaBiophysics/GeneticOriginsReconciled.lean",
+        "public_line": 510,
+        "type_ast_sha256": null,
+        "version": "0.1.4"
+      },
+      "stable_id": "urn:theia-biophysics:thm:TheiaBiophysics.GeneticOriginsReconciled.monomial_vs_arche_divisive_separation_witness",
+      "stable_identity": "urn:theia-biophysics:thm:TheiaBiophysics.GeneticOriginsReconciled.monomial_vs_arche_divisive_separation_witness",
+      "start_line": 510,
+      "type_ast_sha256": null,
+      "value_ast_sha256": null
+    },
+    {
+      "authorship": "primary_source_declaration",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "compiler_or_tactic_generation": "source_declaration",
+      "file": "TheiaBiophysics/GeneticOriginsReconciled.lean",
+      "is_compiler_auxiliary": false,
+      "kind": "theorem",
+      "mathematical_extent": "law",
+      "module": "TheiaBiophysics.GeneticOriginsReconciled",
+      "name": "TheiaBiophysics.GeneticOriginsReconciled.multiWing_ghostTriple_quadratic_explosion",
+      "package_ownership": {
+        "native_root_prefix": true,
+        "owning_module": "TheiaBiophysics.GeneticOriginsReconciled",
+        "owning_package": "theia-biophysics",
+        "owning_root_namespace": "TheiaBiophysics"
+      },
+      "public_file": "TheiaBiophysics/GeneticOriginsReconciled.lean",
+      "public_fqn": "TheiaBiophysics.GeneticOriginsReconciled.multiWing_ghostTriple_quadratic_explosion",
+      "public_line": 116,
+      "public_module": "TheiaBiophysics.GeneticOriginsReconciled",
+      "quantitative_non_vacuity": "pure_no_data",
+      "scientific_role": "public_flagship",
+      "source_provenance": {
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "canonical_source_revision": "0000000000000000000000000000000000000000",
+        "package": "theia-biophysics",
+        "public_file": "TheiaBiophysics/GeneticOriginsReconciled.lean",
+        "public_line": 116,
+        "type_ast_sha256": null,
+        "version": "0.1.4"
+      },
+      "stable_id": "urn:theia-biophysics:thm:TheiaBiophysics.GeneticOriginsReconciled.multiWing_ghostTriple_quadratic_explosion",
+      "stable_identity": "urn:theia-biophysics:thm:TheiaBiophysics.GeneticOriginsReconciled.multiWing_ghostTriple_quadratic_explosion",
+      "start_line": 116,
+      "type_ast_sha256": null,
+      "value_ast_sha256": null
+    },
+    {
+      "authorship": "primary_source_declaration",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "compiler_or_tactic_generation": "source_declaration",
+      "file": "TheiaBiophysics/GeneticOriginsReconciled.lean",
+      "is_compiler_auxiliary": false,
+      "kind": "theorem",
+      "mathematical_extent": "law",
+      "module": "TheiaBiophysics.GeneticOriginsReconciled",
+      "name": "TheiaBiophysics.GeneticOriginsReconciled.oddOrder_complementaryParity_duality",
+      "package_ownership": {
+        "native_root_prefix": true,
+        "owning_module": "TheiaBiophysics.GeneticOriginsReconciled",
+        "owning_package": "theia-biophysics",
+        "owning_root_namespace": "TheiaBiophysics"
+      },
+      "public_file": "TheiaBiophysics/GeneticOriginsReconciled.lean",
+      "public_fqn": "TheiaBiophysics.GeneticOriginsReconciled.oddOrder_complementaryParity_duality",
+      "public_line": 186,
+      "public_module": "TheiaBiophysics.GeneticOriginsReconciled",
+      "quantitative_non_vacuity": "pure_no_data",
+      "scientific_role": "public_flagship",
+      "source_provenance": {
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "canonical_source_revision": "0000000000000000000000000000000000000000",
+        "package": "theia-biophysics",
+        "public_file": "TheiaBiophysics/GeneticOriginsReconciled.lean",
+        "public_line": 186,
+        "type_ast_sha256": null,
+        "version": "0.1.4"
+      },
+      "stable_id": "urn:theia-biophysics:thm:TheiaBiophysics.GeneticOriginsReconciled.oddOrder_complementaryParity_duality",
+      "stable_identity": "urn:theia-biophysics:thm:TheiaBiophysics.GeneticOriginsReconciled.oddOrder_complementaryParity_duality",
+      "start_line": 186,
+      "type_ast_sha256": null,
+      "value_ast_sha256": null
+    },
+    {
+      "authorship": "primary_source_declaration",
+      "axioms": [],
+      "compiler_or_tactic_generation": "source_declaration",
+      "file": "TheiaBiophysics/GeneticOriginsReconciled.lean",
+      "is_compiler_auxiliary": false,
+      "kind": "def",
+      "mathematical_extent": "structural",
+      "module": "TheiaBiophysics.GeneticOriginsReconciled",
+      "name": "TheiaBiophysics.GeneticOriginsReconciled.ringDist11",
+      "package_ownership": {
+        "native_root_prefix": true,
+        "owning_module": "TheiaBiophysics.GeneticOriginsReconciled",
+        "owning_package": "theia-biophysics",
+        "owning_root_namespace": "TheiaBiophysics"
+      },
+      "public_file": "TheiaBiophysics/GeneticOriginsReconciled.lean",
+      "public_fqn": "TheiaBiophysics.GeneticOriginsReconciled.ringDist11",
+      "public_line": 137,
+      "public_module": "TheiaBiophysics.GeneticOriginsReconciled",
+      "quantitative_non_vacuity": "not_applicable",
+      "scientific_role": "public_flagship",
+      "source_provenance": {
+        "axioms": [],
+        "canonical_source_revision": "0000000000000000000000000000000000000000",
+        "package": "theia-biophysics",
+        "public_file": "TheiaBiophysics/GeneticOriginsReconciled.lean",
+        "public_line": 137,
+        "type_ast_sha256": null,
+        "version": "0.1.4"
+      },
+      "stable_id": "urn:theia-biophysics:def:TheiaBiophysics.GeneticOriginsReconciled.ringDist11",
+      "stable_identity": "urn:theia-biophysics:def:TheiaBiophysics.GeneticOriginsReconciled.ringDist11",
+      "start_line": 137,
+      "type_ast_sha256": null,
+      "value_ast_sha256": null
+    },
+    {
+      "authorship": "primary_source_declaration",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "compiler_or_tactic_generation": "source_declaration",
+      "file": "TheiaBiophysics/GeneticOriginsReconciled.lean",
+      "is_compiler_auxiliary": false,
+      "kind": "def",
+      "mathematical_extent": "structural",
+      "module": "TheiaBiophysics.GeneticOriginsReconciled",
+      "name": "TheiaBiophysics.GeneticOriginsReconciled.shrinkTauReal",
+      "package_ownership": {
+        "native_root_prefix": true,
+        "owning_module": "TheiaBiophysics.GeneticOriginsReconciled",
+        "owning_package": "theia-biophysics",
+        "owning_root_namespace": "TheiaBiophysics"
+      },
+      "public_file": "TheiaBiophysics/GeneticOriginsReconciled.lean",
+      "public_fqn": "TheiaBiophysics.GeneticOriginsReconciled.shrinkTauReal",
+      "public_line": 47,
+      "public_module": "TheiaBiophysics.GeneticOriginsReconciled",
+      "quantitative_non_vacuity": "not_applicable",
+      "scientific_role": "public_flagship",
+      "source_provenance": {
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "canonical_source_revision": "0000000000000000000000000000000000000000",
+        "package": "theia-biophysics",
+        "public_file": "TheiaBiophysics/GeneticOriginsReconciled.lean",
+        "public_line": 47,
+        "type_ast_sha256": null,
+        "version": "0.1.4"
+      },
+      "stable_id": "urn:theia-biophysics:def:TheiaBiophysics.GeneticOriginsReconciled.shrinkTauReal",
+      "stable_identity": "urn:theia-biophysics:def:TheiaBiophysics.GeneticOriginsReconciled.shrinkTauReal",
+      "start_line": 47,
+      "type_ast_sha256": null,
+      "value_ast_sha256": null
+    },
+    {
+      "authorship": "primary_source_declaration",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "compiler_or_tactic_generation": "source_declaration",
+      "file": "TheiaBiophysics/GeneticOriginsReconciled.lean",
+      "is_compiler_auxiliary": false,
+      "kind": "theorem",
+      "mathematical_extent": "law",
+      "module": "TheiaBiophysics.GeneticOriginsReconciled",
+      "name": "TheiaBiophysics.GeneticOriginsReconciled.subSaddle_diploidComplementation_snr_iff",
+      "package_ownership": {
+        "native_root_prefix": true,
+        "owning_module": "TheiaBiophysics.GeneticOriginsReconciled",
+        "owning_package": "theia-biophysics",
+        "owning_root_namespace": "TheiaBiophysics"
+      },
+      "public_file": "TheiaBiophysics/GeneticOriginsReconciled.lean",
+      "public_fqn": "TheiaBiophysics.GeneticOriginsReconciled.subSaddle_diploidComplementation_snr_iff",
+      "public_line": 434,
+      "public_module": "TheiaBiophysics.GeneticOriginsReconciled",
+      "quantitative_non_vacuity": "pure_no_data",
+      "scientific_role": "public_flagship",
+      "source_provenance": {
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "canonical_source_revision": "0000000000000000000000000000000000000000",
+        "package": "theia-biophysics",
+        "public_file": "TheiaBiophysics/GeneticOriginsReconciled.lean",
+        "public_line": 434,
+        "type_ast_sha256": null,
+        "version": "0.1.4"
+      },
+      "stable_id": "urn:theia-biophysics:thm:TheiaBiophysics.GeneticOriginsReconciled.subSaddle_diploidComplementation_snr_iff",
+      "stable_identity": "urn:theia-biophysics:thm:TheiaBiophysics.GeneticOriginsReconciled.subSaddle_diploidComplementation_snr_iff",
+      "start_line": 434,
+      "type_ast_sha256": null,
+      "value_ast_sha256": null
+    },
+    {
+      "authorship": "primary_source_declaration",
+      "axioms": [],
+      "compiler_or_tactic_generation": "source_declaration",
+      "file": "TheiaBiophysics/GeneticOriginsReconciled.lean",
+      "is_compiler_auxiliary": false,
+      "kind": "def",
+      "mathematical_extent": "structural",
+      "module": "TheiaBiophysics.GeneticOriginsReconciled",
+      "name": "TheiaBiophysics.GeneticOriginsReconciled.sumUpTo",
+      "package_ownership": {
+        "native_root_prefix": true,
+        "owning_module": "TheiaBiophysics.GeneticOriginsReconciled",
+        "owning_package": "theia-biophysics",
+        "owning_root_namespace": "TheiaBiophysics"
+      },
+      "public_file": "TheiaBiophysics/GeneticOriginsReconciled.lean",
+      "public_fqn": "TheiaBiophysics.GeneticOriginsReconciled.sumUpTo",
+      "public_line": 155,
+      "public_module": "TheiaBiophysics.GeneticOriginsReconciled",
+      "quantitative_non_vacuity": "not_applicable",
+      "scientific_role": "public_flagship",
+      "source_provenance": {
+        "axioms": [],
+        "canonical_source_revision": "0000000000000000000000000000000000000000",
+        "package": "theia-biophysics",
+        "public_file": "TheiaBiophysics/GeneticOriginsReconciled.lean",
+        "public_line": 155,
+        "type_ast_sha256": null,
+        "version": "0.1.4"
+      },
+      "stable_id": "urn:theia-biophysics:def:TheiaBiophysics.GeneticOriginsReconciled.sumUpTo",
+      "stable_identity": "urn:theia-biophysics:def:TheiaBiophysics.GeneticOriginsReconciled.sumUpTo",
+      "start_line": 155,
+      "type_ast_sha256": null,
+      "value_ast_sha256": null
+    },
+    {
+      "authorship": "primary_source_declaration",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "compiler_or_tactic_generation": "source_declaration",
+      "file": "TheiaBiophysics/GeneticOriginsReconciled.lean",
+      "is_compiler_auxiliary": false,
+      "kind": "theorem",
+      "mathematical_extent": "law",
+      "module": "TheiaBiophysics.GeneticOriginsReconciled",
+      "name": "TheiaBiophysics.GeneticOriginsReconciled.thermalSolubility_antiPrion_filter",
+      "package_ownership": {
+        "native_root_prefix": true,
+        "owning_module": "TheiaBiophysics.GeneticOriginsReconciled",
+        "owning_package": "theia-biophysics",
+        "owning_root_namespace": "TheiaBiophysics"
+      },
+      "public_file": "TheiaBiophysics/GeneticOriginsReconciled.lean",
+      "public_fqn": "TheiaBiophysics.GeneticOriginsReconciled.thermalSolubility_antiPrion_filter",
+      "public_line": 231,
+      "public_module": "TheiaBiophysics.GeneticOriginsReconciled",
+      "quantitative_non_vacuity": "pure_no_data",
+      "scientific_role": "public_flagship",
+      "source_provenance": {
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "canonical_source_revision": "0000000000000000000000000000000000000000",
+        "package": "theia-biophysics",
+        "public_file": "TheiaBiophysics/GeneticOriginsReconciled.lean",
+        "public_line": 231,
+        "type_ast_sha256": null,
+        "version": "0.1.4"
+      },
+      "stable_id": "urn:theia-biophysics:thm:TheiaBiophysics.GeneticOriginsReconciled.thermalSolubility_antiPrion_filter",
+      "stable_identity": "urn:theia-biophysics:thm:TheiaBiophysics.GeneticOriginsReconciled.thermalSolubility_antiPrion_filter",
+      "start_line": 231,
+      "type_ast_sha256": null,
+      "value_ast_sha256": null
+    },
+    {
+      "authorship": "primary_source_declaration",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "compiler_or_tactic_generation": "source_declaration",
+      "file": "TheiaBiophysics/GeneticOriginsReconciled.lean",
+      "is_compiler_auxiliary": false,
+      "kind": "theorem",
+      "mathematical_extent": "law",
+      "module": "TheiaBiophysics.GeneticOriginsReconciled",
+      "name": "TheiaBiophysics.GeneticOriginsReconciled.topologicalPersistence_overlap_bifurcation",
+      "package_ownership": {
+        "native_root_prefix": true,
+        "owning_module": "TheiaBiophysics.GeneticOriginsReconciled",
+        "owning_package": "theia-biophysics",
+        "owning_root_namespace": "TheiaBiophysics"
+      },
+      "public_file": "TheiaBiophysics/GeneticOriginsReconciled.lean",
+      "public_fqn": "TheiaBiophysics.GeneticOriginsReconciled.topologicalPersistence_overlap_bifurcation",
+      "public_line": 56,
+      "public_module": "TheiaBiophysics.GeneticOriginsReconciled",
+      "quantitative_non_vacuity": "pure_no_data",
+      "scientific_role": "public_flagship",
+      "source_provenance": {
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "canonical_source_revision": "0000000000000000000000000000000000000000",
+        "package": "theia-biophysics",
+        "public_file": "TheiaBiophysics/GeneticOriginsReconciled.lean",
+        "public_line": 56,
+        "type_ast_sha256": null,
+        "version": "0.1.4"
+      },
+      "stable_id": "urn:theia-biophysics:thm:TheiaBiophysics.GeneticOriginsReconciled.topologicalPersistence_overlap_bifurcation",
+      "stable_identity": "urn:theia-biophysics:thm:TheiaBiophysics.GeneticOriginsReconciled.topologicalPersistence_overlap_bifurcation",
+      "start_line": 56,
+      "type_ast_sha256": null,
+      "value_ast_sha256": null
+    },
+    {
+      "authorship": "primary_source_declaration",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "compiler_or_tactic_generation": "source_declaration",
+      "file": "TheiaBiophysics/Homeostasis.lean",
+      "is_compiler_auxiliary": false,
+      "kind": "theorem",
+      "mathematical_extent": "law",
+      "module": "TheiaBiophysics.Homeostasis",
+      "name": "TheiaBiophysics.Homeostasis.homeostasis_bistable_switch_mismatch_radius_iff",
+      "package_ownership": {
+        "native_root_prefix": true,
+        "owning_module": "TheiaBiophysics.Homeostasis",
+        "owning_package": "theia-biophysics",
+        "owning_root_namespace": "TheiaBiophysics"
+      },
+      "public_file": "TheiaBiophysics/Homeostasis.lean",
+      "public_fqn": "TheiaBiophysics.Homeostasis.homeostasis_bistable_switch_mismatch_radius_iff",
+      "public_line": 101,
+      "public_module": "TheiaBiophysics.Homeostasis",
+      "quantitative_non_vacuity": "pure_no_data",
+      "scientific_role": "public_flagship",
+      "source_provenance": {
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "canonical_source_revision": "0000000000000000000000000000000000000000",
+        "package": "theia-biophysics",
+        "public_file": "TheiaBiophysics/Homeostasis.lean",
+        "public_line": 101,
+        "type_ast_sha256": null,
+        "version": "0.1.4"
+      },
+      "stable_id": "urn:theia-biophysics:thm:TheiaBiophysics.Homeostasis.homeostasis_bistable_switch_mismatch_radius_iff",
+      "stable_identity": "urn:theia-biophysics:thm:TheiaBiophysics.Homeostasis.homeostasis_bistable_switch_mismatch_radius_iff",
+      "start_line": 101,
+      "type_ast_sha256": null,
+      "value_ast_sha256": null
+    },
+    {
+      "authorship": "primary_source_declaration",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "compiler_or_tactic_generation": "source_declaration",
+      "file": "TheiaBiophysics/Homeostasis.lean",
+      "is_compiler_auxiliary": false,
+      "kind": "theorem",
+      "mathematical_extent": "law",
+      "module": "TheiaBiophysics.Homeostasis",
+      "name": "TheiaBiophysics.Homeostasis.homeostasis_dale_opponent_balance_and_scale_invariance",
+      "package_ownership": {
+        "native_root_prefix": true,
+        "owning_module": "TheiaBiophysics.Homeostasis",
+        "owning_package": "theia-biophysics",
+        "owning_root_namespace": "TheiaBiophysics"
+      },
+      "public_file": "TheiaBiophysics/Homeostasis.lean",
+      "public_fqn": "TheiaBiophysics.Homeostasis.homeostasis_dale_opponent_balance_and_scale_invariance",
+      "public_line": 82,
+      "public_module": "TheiaBiophysics.Homeostasis",
+      "quantitative_non_vacuity": "pure_no_data",
+      "scientific_role": "public_flagship",
+      "source_provenance": {
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "canonical_source_revision": "0000000000000000000000000000000000000000",
+        "package": "theia-biophysics",
+        "public_file": "TheiaBiophysics/Homeostasis.lean",
+        "public_line": 82,
+        "type_ast_sha256": null,
+        "version": "0.1.4"
+      },
+      "stable_id": "urn:theia-biophysics:thm:TheiaBiophysics.Homeostasis.homeostasis_dale_opponent_balance_and_scale_invariance",
+      "stable_identity": "urn:theia-biophysics:thm:TheiaBiophysics.Homeostasis.homeostasis_dale_opponent_balance_and_scale_invariance",
+      "start_line": 82,
+      "type_ast_sha256": null,
+      "value_ast_sha256": null
+    },
+    {
+      "authorship": "primary_source_declaration",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "compiler_or_tactic_generation": "source_declaration",
+      "file": "TheiaBiophysics/Homeostasis.lean",
+      "is_compiler_auxiliary": false,
+      "kind": "theorem",
+      "mathematical_extent": "law",
+      "module": "TheiaBiophysics.Homeostasis",
+      "name": "TheiaBiophysics.Homeostasis.homeostasis_opponent_shunt_integral_contraction",
+      "package_ownership": {
+        "native_root_prefix": true,
+        "owning_module": "TheiaBiophysics.Homeostasis",
+        "owning_package": "theia-biophysics",
+        "owning_root_namespace": "TheiaBiophysics"
+      },
+      "public_file": "TheiaBiophysics/Homeostasis.lean",
+      "public_fqn": "TheiaBiophysics.Homeostasis.homeostasis_opponent_shunt_integral_contraction",
+      "public_line": 47,
+      "public_module": "TheiaBiophysics.Homeostasis",
+      "quantitative_non_vacuity": "pure_no_data",
+      "scientific_role": "public_flagship",
+      "source_provenance": {
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "canonical_source_revision": "0000000000000000000000000000000000000000",
+        "package": "theia-biophysics",
+        "public_file": "TheiaBiophysics/Homeostasis.lean",
+        "public_line": 47,
+        "type_ast_sha256": null,
+        "version": "0.1.4"
+      },
+      "stable_id": "urn:theia-biophysics:thm:TheiaBiophysics.Homeostasis.homeostasis_opponent_shunt_integral_contraction",
+      "stable_identity": "urn:theia-biophysics:thm:TheiaBiophysics.Homeostasis.homeostasis_opponent_shunt_integral_contraction",
+      "start_line": 47,
+      "type_ast_sha256": null,
+      "value_ast_sha256": null
+    },
+    {
+      "authorship": "primary_source_declaration",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "compiler_or_tactic_generation": "source_declaration",
+      "file": "TheiaBiophysics/Homeostasis.lean",
+      "is_compiler_auxiliary": false,
+      "kind": "theorem",
+      "mathematical_extent": "law",
+      "module": "TheiaBiophysics.Homeostasis",
+      "name": "TheiaBiophysics.Homeostasis.homeostasis_overdamped_pure_shunt_no_overshoot",
+      "package_ownership": {
+        "native_root_prefix": true,
+        "owning_module": "TheiaBiophysics.Homeostasis",
+        "owning_package": "theia-biophysics",
+        "owning_root_namespace": "TheiaBiophysics"
+      },
+      "public_file": "TheiaBiophysics/Homeostasis.lean",
+      "public_fqn": "TheiaBiophysics.Homeostasis.homeostasis_overdamped_pure_shunt_no_overshoot",
+      "public_line": 27,
+      "public_module": "TheiaBiophysics.Homeostasis",
+      "quantitative_non_vacuity": "pure_no_data",
+      "scientific_role": "public_flagship",
+      "source_provenance": {
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "canonical_source_revision": "0000000000000000000000000000000000000000",
+        "package": "theia-biophysics",
+        "public_file": "TheiaBiophysics/Homeostasis.lean",
+        "public_line": 27,
+        "type_ast_sha256": null,
+        "version": "0.1.4"
+      },
+      "stable_id": "urn:theia-biophysics:thm:TheiaBiophysics.Homeostasis.homeostasis_overdamped_pure_shunt_no_overshoot",
+      "stable_identity": "urn:theia-biophysics:thm:TheiaBiophysics.Homeostasis.homeostasis_overdamped_pure_shunt_no_overshoot",
+      "start_line": 27,
+      "type_ast_sha256": null,
+      "value_ast_sha256": null
+    },
+    {
+      "authorship": "primary_source_declaration",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "compiler_or_tactic_generation": "source_declaration",
+      "file": "TheiaBiophysics/Homeostasis.lean",
+      "is_compiler_auxiliary": false,
+      "kind": "theorem",
+      "mathematical_extent": "law",
+      "module": "TheiaBiophysics.Homeostasis",
+      "name": "TheiaBiophysics.Homeostasis.homeostasis_signed_integrator_ringing_converse",
+      "package_ownership": {
+        "native_root_prefix": true,
+        "owning_module": "TheiaBiophysics.Homeostasis",
+        "owning_package": "theia-biophysics",
+        "owning_root_namespace": "TheiaBiophysics"
+      },
+      "public_file": "TheiaBiophysics/Homeostasis.lean",
+      "public_fqn": "TheiaBiophysics.Homeostasis.homeostasis_signed_integrator_ringing_converse",
+      "public_line": 69,
+      "public_module": "TheiaBiophysics.Homeostasis",
+      "quantitative_non_vacuity": "pure_no_data",
+      "scientific_role": "public_flagship",
+      "source_provenance": {
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "canonical_source_revision": "0000000000000000000000000000000000000000",
+        "package": "theia-biophysics",
+        "public_file": "TheiaBiophysics/Homeostasis.lean",
+        "public_line": 69,
+        "type_ast_sha256": null,
+        "version": "0.1.4"
+      },
+      "stable_id": "urn:theia-biophysics:thm:TheiaBiophysics.Homeostasis.homeostasis_signed_integrator_ringing_converse",
+      "stable_identity": "urn:theia-biophysics:thm:TheiaBiophysics.Homeostasis.homeostasis_signed_integrator_ringing_converse",
+      "start_line": 69,
+      "type_ast_sha256": null,
+      "value_ast_sha256": null
+    },
+    {
+      "authorship": "primary_source_declaration",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "compiler_or_tactic_generation": "source_declaration",
+      "file": "TheiaBiophysics/MassActionCRN.lean",
+      "is_compiler_auxiliary": false,
+      "kind": "theorem",
+      "mathematical_extent": "law",
+      "module": "TheiaBiophysics.MassActionCRN",
+      "name": "TheiaBiophysics.MassActionCRN.crn_linear_species_and_reaction_complexity",
+      "package_ownership": {
+        "native_root_prefix": true,
+        "owning_module": "TheiaBiophysics.MassActionCRN",
+        "owning_package": "theia-biophysics",
+        "owning_root_namespace": "TheiaBiophysics"
+      },
+      "public_file": "TheiaBiophysics/MassActionCRN.lean",
+      "public_fqn": "TheiaBiophysics.MassActionCRN.crn_linear_species_and_reaction_complexity",
+      "public_line": 89,
+      "public_module": "TheiaBiophysics.MassActionCRN",
+      "quantitative_non_vacuity": "pure_no_data",
+      "scientific_role": "public_flagship",
+      "source_provenance": {
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "canonical_source_revision": "0000000000000000000000000000000000000000",
+        "package": "theia-biophysics",
+        "public_file": "TheiaBiophysics/MassActionCRN.lean",
+        "public_line": 89,
+        "type_ast_sha256": null,
+        "version": "0.1.4"
+      },
+      "stable_id": "urn:theia-biophysics:thm:TheiaBiophysics.MassActionCRN.crn_linear_species_and_reaction_complexity",
+      "stable_identity": "urn:theia-biophysics:thm:TheiaBiophysics.MassActionCRN.crn_linear_species_and_reaction_complexity",
+      "start_line": 89,
+      "type_ast_sha256": null,
+      "value_ast_sha256": null
+    },
+    {
+      "authorship": "primary_source_declaration",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "compiler_or_tactic_generation": "source_declaration",
+      "file": "TheiaBiophysics/MassActionCRN.lean",
+      "is_compiler_auxiliary": false,
+      "kind": "theorem",
+      "mathematical_extent": "law",
+      "module": "TheiaBiophysics.MassActionCRN",
+      "name": "TheiaBiophysics.MassActionCRN.crn_positive_cone_qss_conservation_and_target",
+      "package_ownership": {
+        "native_root_prefix": true,
+        "owning_module": "TheiaBiophysics.MassActionCRN",
+        "owning_package": "theia-biophysics",
+        "owning_root_namespace": "TheiaBiophysics"
+      },
+      "public_file": "TheiaBiophysics/MassActionCRN.lean",
+      "public_fqn": "TheiaBiophysics.MassActionCRN.crn_positive_cone_qss_conservation_and_target",
+      "public_line": 22,
+      "public_module": "TheiaBiophysics.MassActionCRN",
+      "quantitative_non_vacuity": "pure_no_data",
+      "scientific_role": "public_flagship",
+      "source_provenance": {
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "canonical_source_revision": "0000000000000000000000000000000000000000",
+        "package": "theia-biophysics",
+        "public_file": "TheiaBiophysics/MassActionCRN.lean",
+        "public_line": 22,
+        "type_ast_sha256": null,
+        "version": "0.1.4"
+      },
+      "stable_id": "urn:theia-biophysics:thm:TheiaBiophysics.MassActionCRN.crn_positive_cone_qss_conservation_and_target",
+      "stable_identity": "urn:theia-biophysics:thm:TheiaBiophysics.MassActionCRN.crn_positive_cone_qss_conservation_and_target",
+      "start_line": 22,
+      "type_ast_sha256": null,
+      "value_ast_sha256": null
+    },
+    {
+      "authorship": "primary_source_declaration",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "compiler_or_tactic_generation": "source_declaration",
+      "file": "TheiaBiophysics/MassActionCRN.lean",
+      "is_compiler_auxiliary": false,
+      "kind": "theorem",
+      "mathematical_extent": "law",
+      "module": "TheiaBiophysics.MassActionCRN",
+      "name": "TheiaBiophysics.MassActionCRN.crn_signed_edge_unrealizable_by_nonneg_enzyme",
+      "package_ownership": {
+        "native_root_prefix": true,
+        "owning_module": "TheiaBiophysics.MassActionCRN",
+        "owning_package": "theia-biophysics",
+        "owning_root_namespace": "TheiaBiophysics"
+      },
+      "public_file": "TheiaBiophysics/MassActionCRN.lean",
+      "public_fqn": "TheiaBiophysics.MassActionCRN.crn_signed_edge_unrealizable_by_nonneg_enzyme",
+      "public_line": 65,
+      "public_module": "TheiaBiophysics.MassActionCRN",
+      "quantitative_non_vacuity": "pure_no_data",
+      "scientific_role": "public_flagship",
+      "source_provenance": {
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "canonical_source_revision": "0000000000000000000000000000000000000000",
+        "package": "theia-biophysics",
+        "public_file": "TheiaBiophysics/MassActionCRN.lean",
+        "public_line": 65,
+        "type_ast_sha256": null,
+        "version": "0.1.4"
+      },
+      "stable_id": "urn:theia-biophysics:thm:TheiaBiophysics.MassActionCRN.crn_signed_edge_unrealizable_by_nonneg_enzyme",
+      "stable_identity": "urn:theia-biophysics:thm:TheiaBiophysics.MassActionCRN.crn_signed_edge_unrealizable_by_nonneg_enzyme",
+      "start_line": 65,
+      "type_ast_sha256": null,
+      "value_ast_sha256": null
+    },
+    {
+      "authorship": "primary_source_declaration",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "compiler_or_tactic_generation": "source_declaration",
+      "file": "TheiaBiophysics/MassActionCRN.lean",
+      "is_compiler_auxiliary": false,
+      "kind": "theorem",
+      "mathematical_extent": "law",
+      "module": "TheiaBiophysics.MassActionCRN",
+      "name": "TheiaBiophysics.MassActionCRN.crn_tikhonov_qss_tracking_bound",
+      "package_ownership": {
+        "native_root_prefix": true,
+        "owning_module": "TheiaBiophysics.MassActionCRN",
+        "owning_package": "theia-biophysics",
+        "owning_root_namespace": "TheiaBiophysics"
+      },
+      "public_file": "TheiaBiophysics/MassActionCRN.lean",
+      "public_fqn": "TheiaBiophysics.MassActionCRN.crn_tikhonov_qss_tracking_bound",
+      "public_line": 74,
+      "public_module": "TheiaBiophysics.MassActionCRN",
+      "quantitative_non_vacuity": "pure_no_data",
+      "scientific_role": "public_flagship",
+      "source_provenance": {
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "canonical_source_revision": "0000000000000000000000000000000000000000",
+        "package": "theia-biophysics",
+        "public_file": "TheiaBiophysics/MassActionCRN.lean",
+        "public_line": 74,
+        "type_ast_sha256": null,
+        "version": "0.1.4"
+      },
+      "stable_id": "urn:theia-biophysics:thm:TheiaBiophysics.MassActionCRN.crn_tikhonov_qss_tracking_bound",
+      "stable_identity": "urn:theia-biophysics:thm:TheiaBiophysics.MassActionCRN.crn_tikhonov_qss_tracking_bound",
+      "start_line": 74,
+      "type_ast_sha256": null,
+      "value_ast_sha256": null
+    },
+    {
+      "authorship": "compiler_auxiliary",
+      "axioms": [],
+      "compiler_or_tactic_generation": "compiler_match_aux",
+      "file": "TheiaBiophysics/GeneticOriginsReconciled.lean",
+      "is_compiler_auxiliary": true,
+      "kind": "def",
+      "mathematical_extent": "structural",
+      "module": "TheiaBiophysics.GeneticOriginsReconciled",
+      "name": "TheiaBiophysics.GeneticOriginsReconciled.coprimeVernier_allPairs_completeness_vs_equalPeriod_stall.match_1_1",
+      "package_ownership": {
+        "native_root_prefix": true,
+        "owning_module": "TheiaBiophysics.GeneticOriginsReconciled",
+        "owning_package": "theia-biophysics",
+        "owning_root_namespace": "TheiaBiophysics"
+      },
+      "public_file": "TheiaBiophysics/GeneticOriginsReconciled.lean",
+      "public_fqn": "TheiaBiophysics.GeneticOriginsReconciled.coprimeVernier_allPairs_completeness_vs_equalPeriod_stall.match_1_1",
+      "public_line": 1,
+      "public_module": "TheiaBiophysics.GeneticOriginsReconciled",
+      "quantitative_non_vacuity": "not_applicable",
+      "scientific_role": "supporting_mechanism",
+      "source_provenance": {
+        "axioms": [],
+        "canonical_source_revision": "0000000000000000000000000000000000000000",
+        "package": "theia-biophysics",
+        "public_file": "TheiaBiophysics/GeneticOriginsReconciled.lean",
+        "public_line": 1,
+        "type_ast_sha256": null,
+        "version": "0.1.4"
+      },
+      "stable_id": "urn:theia-biophysics:def:TheiaBiophysics.GeneticOriginsReconciled.coprimeVernier_allPairs_completeness_vs_equalPeriod_stall.match_1_1",
+      "stable_identity": "urn:theia-biophysics:def:TheiaBiophysics.GeneticOriginsReconciled.coprimeVernier_allPairs_completeness_vs_equalPeriod_stall.match_1_1",
+      "start_line": 1,
+      "type_ast_sha256": null,
+      "value_ast_sha256": null
+    },
+    {
+      "authorship": "compiler_auxiliary",
+      "axioms": [],
+      "compiler_or_tactic_generation": "compiler_match_aux",
+      "file": "TheiaBiophysics/GeneticOriginsReconciled.lean",
+      "is_compiler_auxiliary": true,
+      "kind": "def",
+      "mathematical_extent": "structural",
+      "module": "TheiaBiophysics.GeneticOriginsReconciled",
+      "name": "TheiaBiophysics.GeneticOriginsReconciled.sumUpTo.match_1",
+      "package_ownership": {
+        "native_root_prefix": true,
+        "owning_module": "TheiaBiophysics.GeneticOriginsReconciled",
+        "owning_package": "theia-biophysics",
+        "owning_root_namespace": "TheiaBiophysics"
+      },
+      "public_file": "TheiaBiophysics/GeneticOriginsReconciled.lean",
+      "public_fqn": "TheiaBiophysics.GeneticOriginsReconciled.sumUpTo.match_1",
+      "public_line": 1,
+      "public_module": "TheiaBiophysics.GeneticOriginsReconciled",
+      "quantitative_non_vacuity": "not_applicable",
+      "scientific_role": "supporting_mechanism",
+      "source_provenance": {
+        "axioms": [],
+        "canonical_source_revision": "0000000000000000000000000000000000000000",
+        "package": "theia-biophysics",
+        "public_file": "TheiaBiophysics/GeneticOriginsReconciled.lean",
+        "public_line": 1,
+        "type_ast_sha256": null,
+        "version": "0.1.4"
+      },
+      "stable_id": "urn:theia-biophysics:def:TheiaBiophysics.GeneticOriginsReconciled.sumUpTo.match_1",
+      "stable_identity": "urn:theia-biophysics:def:TheiaBiophysics.GeneticOriginsReconciled.sumUpTo.match_1",
+      "start_line": 1,
+      "type_ast_sha256": null,
+      "value_ast_sha256": null
+    }
+  ],
+  "extent_stratification_summary": {
+    "all_declaration_extents": {
+      "law": 37,
+      "point": 2,
+      "structural": 10
+    },
+    "classifier": "pti_extent_classifier/v1 (ConstantInfo.type Meta.forallTelescope)",
+    "primary_theorem_extents": {
+      "law": 37,
+      "point": 2
+    }
+  },
+  "lazy_upstream_aux_accounting": [],
+  "lazy_upstream_aux_count": 0,
+  "module_count": 5,
+  "origin_policy": "compiled_public_package_owned_declarations_only",
+  "package": "theia-biophysics",
+  "ranking_policy": "primary_source_declarations_first_then_compiler_auxiliaries",
+  "release_provenance": {
+    "canonical_source_revision": "0000000000000000000000000000000000000000",
+    "export_specification_digest": "d0621958fbf99de9d03ebba62e44652c90f32ac0066969873e9ae79433614573",
+    "export_toolchain_digest": "c88c15c32c7d6509303d7230aab8607430a1dedc2b54fdebfdbdd0da610f5035",
+    "export_toolchain_revision": "0000000000000000000000000000000000000000"
+  },
+  "root_namespace": "TheiaBiophysics",
+  "schema_version": "open-library-public-theorem-index/v2-b3",
+  "version": "0.1.4"
+}

@@ -1,0 +1,38 @@
+{
+  "dist_info_files": {
+    "theia_biophysics-0.1.4.dist-info/METADATA": "0dfee7cbf5cf763a1421cba27009053aaeb6bbbe3bfa3a98321e7d1a6708ed69",
+    "theia_biophysics-0.1.4.dist-info/RECORD": "00eac7c6079acb794239aafb5508a95133ab611b35b0cec372ae5939b377443f",
+    "theia_biophysics-0.1.4.dist-info/WHEEL": "ff309ddcdd65ebd02bc724dbf2bcc4a0ff53a5b61792a44548d383e4ebb19d3b",
+    "theia_biophysics-0.1.4.dist-info/entry_points.txt": "2100528f2517d0e4148891aadd77f1b5eb8958fbf5577760f7f1b244ea3c50ec",
+    "theia_biophysics-0.1.4.dist-info/licenses/LICENSE": "61a195078c8d591bb2b2e8ef6e8e76cf0a19b560ca2046e2d5fa76b0d03f0989",
+    "theia_biophysics-0.1.4.dist-info/top_level.txt": "d28b35626fb3b10471d15c5347d22b5893a3f7947185b000b10072c6ea375de4"
+  },
+  "dist_name": "theia-biophysics",
+  "expected_wheel_generator": "setuptools (80.9.0)",
+  "installed_file_count": 10,
+  "installed_files": {
+    "theia_biophysics/__init__.py": "3aa7c0a8332a36e2e0b3dfd442b16f616779f3e63a66431b08b02c82ebac05d2",
+    "theia_biophysics/__main__.py": "5830a33cfede10e06f0ca1b988bd31daaf89d79280c4f9566d915bd3028bb874",
+    "theia_biophysics/cli.py": "4b1aff8bdc6919a1bacb82823456d89b381534bd064942ae6cf16b540ea43d35",
+    "theia_biophysics/contagion.py": "7562b1d9889916b8727f6b176d60d40c1fceb4a6f64785f89a0226c9cf182a2f",
+    "theia_biophysics/crn.py": "8ba58fc5761ee0c8b5851e201fdb94850ea178c9f923e06807d9bf7c0527da97",
+    "theia_biophysics/demos.py": "339bf9a7eb70b3ae0a67ad4a870a1fba84b93d53cc4d880e123cfd1e9e915cc0",
+    "theia_biophysics/ecology.py": "300ae84646471a09629413a57e431df1e48cc58a112331679de219e63b129a4b",
+    "theia_biophysics/genetic_origins.py": "58b2362c38bf324e4b6570cdf0672cb9e7d093243eef583795f5a995d7076e95",
+    "theia_biophysics/homeostasis.py": "a0703ea1ed0ce5472434f763623102bd2aefc6d2b42b23db6a5320b214b2fc03",
+    "theia_biophysics/semantic_c14.py": "075509be5a6c0247959f9d437e4dbac3afef9d0b387f253ce987b1086d106a55"
+  },
+  "py_pkg": "theia_biophysics",
+  "repo": "theia-biophysics",
+  "schema_version": "open-library-approved-payload-manifest/v2",
+  "source_anchor_sha256": {
+    "CITATION.cff": "68f5b90ab0e5b366f8f6232ee065133c73be4391f7851e03ac12f571cb015a84",
+    "LICENSE": "61a195078c8d591bb2b2e8ef6e8e76cf0a19b560ca2046e2d5fa76b0d03f0989",
+    "README.md": "1cd0fb5487b4daf880fb3d4e8c9fe6e52cc07e7f239262075b019658d86cff7f",
+    "pyproject.toml": "3721c3eb35af03033929254da4d3bc8da58affbe5cbd88cec825bb1ce655760d"
+  },
+  "source_date_epoch": 1798761600,
+  "version": "0.1.4",
+  "wheel_dist_info_sha256": "fd7eb1a9eb3993d094757d78465423e1f05e5eae00dd86e914a12dcb09b23af7",
+  "wheel_installed_payload_sha256": "6cead29aba5610b8703c0d578420595352b44a395b2c26f85db02d4a2230b08d"
+}

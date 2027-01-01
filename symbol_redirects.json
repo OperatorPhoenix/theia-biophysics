@@ -1,0 +1,27 @@
+{
+  "package": "theia-biophysics",
+  "redirects": [
+    {
+      "legacy_monorepo_fqn": "AtlasTheory.OrganismDynamics.GeneticOriginsLaws.topologicalPersistence_overlap_bifurcation",
+      "public_fqn": "TheiaBiophysics.GeneticOriginsReconciled.topologicalPersistence_overlap_bifurcation",
+      "status": "tightened_reconciled"
+    },
+    {
+      "legacy_monorepo_fqn": "AtlasTheory.OrganismDynamics.GeneticOriginsLaws.thermalSolubility_antiPrion_filter",
+      "public_fqn": "TheiaBiophysics.GeneticOriginsReconciled.thermalSolubility_antiPrion_filter",
+      "status": "tightened_reconciled"
+    },
+    {
+      "legacy_monorepo_fqn": "AtlasTheory.OrganismDynamics.GeneticOriginsLaws.isothermalChiralHelicase_vs_equilibriumHBond",
+      "public_fqn": "TheiaBiophysics.GeneticOriginsReconciled.isothermalChiralHelicase_saturated_threshold_iff",
+      "status": "split_and_tightened_noncircular"
+    },
+    {
+      "legacy_monorepo_fqn": "AtlasTheory.OrganismDynamics.GeneticOriginsLaws.conformerDegree8_Z11_exact_154_and_twoConformer_165",
+      "public_fqn": "TheiaBiophysics.GeneticOriginsReconciled.conformerDegree8_Z11_exact_154_and_twoConformer_165",
+      "status": "preserved_point_extent_N11"
+    }
+  ],
+  "schema_version": "open-library-symbol-redirects/v1",
+  "version": "0.1.0"
+}

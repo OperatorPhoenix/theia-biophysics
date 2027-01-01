@@ -1,0 +1,45 @@
+{
+  "artifact_digests": {
+    "citation_cff_sha256": "68f5b90ab0e5b366f8f6232ee065133c73be4391f7851e03ac12f571cb015a84",
+    "public_theorem_index_sha256": "63045855e7c3148d678c6ecb894a2f5e5273d7b24b60449df1ddf86c73b7b21a",
+    "sdist_sha256": "d30ba3828fa9577995b2b8460afe3ce33f04febaa8f7b95e13c4c20897182584",
+    "wheel_sha256": "62ad21ffa85b5148059ee258be2739d12780faa03c1ae7241ebaf97f4f96f3ee"
+  },
+  "b3_index_hygiene": {
+    "authored_count": 47,
+    "compiler_auxiliary_count": 2,
+    "count": 49,
+    "deduplicated_repeat_count": 0,
+    "lazy_upstream_aux_count": 0,
+    "public_theorem_index_sha256": "63045855e7c3148d678c6ecb894a2f5e5273d7b24b60449df1ddf86c73b7b21a",
+    "schema_version": "open-library-public-theorem-index/v2-b3"
+  },
+  "github_org": "OperatorPhoenix",
+  "intended_public_release_date": "2027-01-01",
+  "layer": 2,
+  "lean_root_namespace": "TheiaBiophysics",
+  "license_spdx": "LicenseRef-MITNC-1.1",
+  "package": "theia-biophysics",
+  "pypi_distribution_name": "theia-biophysics",
+  "python_import_package": "theia_biophysics",
+  "rc_jan1_final_build_epoch": 1798617600,
+  "rc_jan1_pass3_build_epoch": 1798639200,
+  "rc_jan1_pass4_source_date_epoch": 1798761600,
+  "rc_jan1_pass5_source_date_epoch": 1798761600,
+  "repository_url": "https://github.com/OperatorPhoenix/theia-biophysics",
+  "schema_version": "open-library-release-manifest/v1",
+  "source_date_epoch": 1798620000,
+  "upstream_pins": {
+    "arche-dynamics": {
+      "bare_git_rev": "f720290e39d7e282e2d97f2bce05de5dc96db210",
+      "pypi_distribution": "arche-dynamics",
+      "version": "0.1.6"
+    },
+    "theia": {
+      "bare_git_rev": "93c83fe25a1783a3706cd325d8875fc76d725d34",
+      "pypi_distribution": "theia-dynamics",
+      "version": "0.1.6"
+    }
+  },
+  "version": "0.1.4"
+}

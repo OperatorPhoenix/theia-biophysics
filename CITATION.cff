@@ -1,0 +1,35 @@
+cff-version: 1.2.0
+message: If you use this software, formal proof library, or research manuscript collection, please cite
+  it using the metadata below (released under MITNC-1.1).
+type: software
+title: 'THEIA Biophysics (theia-biophysics): Three-Regime Pre-Genetic Autocatalysis and Mass-Action Divisive
+  Biophysics'
+version: 0.1.4
+date-released: '2027-01-01'
+authors:
+- family-names: Phoenix
+  alias: OperatorPhoenix
+  website: https://github.com/OperatorPhoenix
+repository-code: https://github.com/OperatorPhoenix/theia-biophysics
+url: https://github.com/OperatorPhoenix/open-library
+license-url: https://github.com/OperatorPhoenix/theia-biophysics/blob/main/LICENSE
+abstract: Standalone Lean 4 and exact-rational Python library formally separating unnormalized monomial,
+  hard-clipped, and canonical divisive pre-genetic replication models alongside nonnegative mass-action
+  enzyme compilation, predator-prey ecology, simplicial contagion, and opponent-shunt homeostasis.
+keywords:
+- theia-biophysics
+- chemical-reaction-networks
+- autocatalysis
+- divisive-normalization
+- mathematical-biology
+- lean4
+references:
+- type: report
+  title: 'P07C: Three-Regime Pre-Genetic Autocatalysis Reconciliation and Exact Mass-Action Divisive Biophysics
+    in Lean 4'
+  authors:
+  - family-names: Phoenix
+    alias: OperatorPhoenix
+    website: https://github.com/OperatorPhoenix
+  year: 2027
+  url: https://github.com/OperatorPhoenix/open-library/blob/main/papers/specialized/P07C_pregenetic_autocatalysis_and_divisive_biophysics.md
